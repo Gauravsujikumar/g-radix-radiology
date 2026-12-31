@@ -21,9 +21,31 @@ from backend.routes import auth, dashboard, examinations, metrics, patients
 FRONTEND_DIST = PROJECT_ROOT / "frontend" / "dist"
 
 
+import threading
+
+
+def _prewarm_models_background() -> None:
+    """Warm DINOv2, the 368k GPU concept bank, DenseNet-121 & PSPNet after boot
+    so even the very first X-ray upload responds in under ~1 second."""
+    try:
+        from src.cxr_localization import get_xrv_analyzer
+        from src.feature_extraction import get_cached_concept_tensor
+        from src.inference import get_inference_engine
+
+        eng = get_inference_engine()
+        eng.load()
+        get_cached_concept_tensor(eng.clip_concept_path, device=eng.device)
+        get_xrv_analyzer().load()
+        print("[G-RADIX] Models & 368k concept bank pre-warmed and ready.")
+    except Exception as exc:
+        print(f"[G-RADIX] Startup pre-warm skipped: {exc}")
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     init_db()
+    if os.environ.get("GRADIX_PREWARM", "1") != "0":
+        threading.Thread(target=_prewarm_models_background, daemon=True).start()
     yield
 
 

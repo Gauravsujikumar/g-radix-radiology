@@ -111,8 +111,21 @@ async def create_and_analyze_examination(
         raw_bytes = await xray_file.read()
         if len(raw_bytes) == 0:
             raise HTTPException(status_code=400, detail="Uploaded X-ray file is empty.")
-        xray_saved_path = UPLOADS_DIR / "xrays" / f"{exam_uid}{ext}"
-        xray_saved_path.write_bytes(raw_bytes)
+        # Cap huge phone/web images cleanly at max 1024 px longest edge for fast heatmap PNGs
+        # and instant browser loading (models internally resize to 448x448 / 224x224 / 512x512).
+        try:
+            from io import BytesIO
+            from PIL import Image as _PILImage
+
+            with _PILImage.open(BytesIO(raw_bytes)) as _im:
+                _im = _im.convert("RGB")
+                if max(_im.size) > 1024:
+                    _im.thumbnail((1024, 1024), _PILImage.Resampling.LANCZOS)
+                xray_saved_path = UPLOADS_DIR / "xrays" / f"{exam_uid}.png"
+                _im.save(xray_saved_path, format="PNG", compress_level=1)
+        except Exception:
+            xray_saved_path = UPLOADS_DIR / "xrays" / f"{exam_uid}{ext}"
+            xray_saved_path.write_bytes(raw_bytes)
         xray_orig_name = xray_file.filename
     elif demo_study_id.strip():
         meta_path = PROJECT_ROOT / "dataset" / "processed" / "features" / "study_metadata.csv"

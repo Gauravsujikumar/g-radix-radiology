@@ -289,9 +289,11 @@ class CLEARInferenceEngine:
             alignment_i(y) = cos(w_y, c_i)
             weighted_contribution_i(y) = s_i * (w_y · c_i)
         """
-        clip_mm = np.load(self.clip_concept_path, mmap_mode="r")
+        from src.feature_extraction import get_cached_concept_tensor
+
         idxs = [it["concept_idx"] for it in top_concepts]
-        c_vecs = np.array(clip_mm[idxs], dtype=np.float32, copy=True)  # [K, 768]
+        concept_mat = get_cached_concept_tensor(self.clip_concept_path, device=self.device)
+        c_vecs = concept_mat[idxs].float().cpu().numpy()  # [K, 768]
         c_norms = np.linalg.norm(c_vecs, axis=1, keepdims=True)
         c_vecs = c_vecs / np.where(c_norms == 0, 1.0, c_norms)
 

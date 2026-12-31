@@ -174,7 +174,7 @@ def _save_rgba_overlay(norm_hw: np.ndarray, out_path: Path, *, max_alpha: float 
     if hi < 1e-6:
         rgba = np.zeros((norm_hw.shape[0], norm_hw.shape[1], 4), dtype=np.uint8)
         out_path.parent.mkdir(parents=True, exist_ok=True)
-        Image.fromarray(rgba, mode="RGBA").save(out_path, format="PNG")
+        Image.fromarray(rgba, mode="RGBA").save(out_path, format="PNG", compress_level=1)
         return
 
     norm = np.clip(norm_hw / hi, 0.0, 1.0)
@@ -183,7 +183,7 @@ def _save_rgba_overlay(norm_hw: np.ndarray, out_path: Path, *, max_alpha: float 
     alpha = np.where(norm < 0.22, 0.0, np.power((norm - 0.22) / 0.78, 1.1) * max_alpha)
     rgba[..., 3] = np.clip(alpha, 0.0, 1.0)
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    Image.fromarray((rgba * 255.0).astype(np.uint8), mode="RGBA").save(out_path, format="PNG")
+    Image.fromarray((rgba * 255.0).astype(np.uint8), mode="RGBA").save(out_path, format="PNG", compress_level=1)
 
 
 def _save_composite(base_path: Path, overlay_path: Path, out_path: Path) -> None:
