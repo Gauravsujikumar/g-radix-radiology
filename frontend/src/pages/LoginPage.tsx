@@ -63,7 +63,7 @@ export function LoginPage({ onSuccess, revealed = true }: LoginPageProps) {
       </svg>
 
       {/* Main Split Container */}
-      <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-col items-center justify-between gap-10 px-6 py-12 lg:flex-row lg:gap-14 lg:px-10">
+      <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-col items-center justify-between gap-6 px-4 py-8 sm:gap-10 sm:px-6 sm:py-12 lg:flex-row lg:gap-14 lg:px-10">
         {/* LEFT: Clean Official G-RADIX Logo (matches mockup cleanly) */}
         <div
           className={`flex w-full flex-col items-center justify-center transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] lg:w-[58%] lg:items-start ${
@@ -73,13 +73,13 @@ export function LoginPage({ onSuccess, revealed = true }: LoginPageProps) {
           <img
             src="/branding/gradix-logo-transparent.png"
             alt="G-RADIX Radiology AI"
-            className="w-[360px] max-w-full drop-shadow-sm sm:w-[540px] lg:w-[660px]"
+            className="w-[260px] max-w-[85vw] drop-shadow-sm sm:w-[480px] lg:w-[660px]"
           />
         </div>
 
         {/* RIGHT: Clean Rounded White Sign In Card matching G-RADIX mockup */}
         <div
-          className={`w-full max-w-[440px] rounded-[28px] border border-emerald-200/70 bg-white/95 p-8 shadow-[0_24px_65px_rgba(6,95,48,0.12)] backdrop-blur-md transition-all delay-100 duration-800 ease-[cubic-bezier(0.22,1,0.36,1)] sm:p-10 ${
+          className={`w-full max-w-[440px] rounded-[24px] border border-emerald-200/70 bg-white/95 p-6 shadow-[0_24px_65px_rgba(6,95,48,0.12)] backdrop-blur-md transition-all delay-100 duration-800 ease-[cubic-bezier(0.22,1,0.36,1)] sm:rounded-[28px] sm:p-10 ${
             revealed ? 'translate-x-0 translate-y-0 opacity-100' : 'translate-y-8 opacity-0 lg:translate-x-8 lg:translate-y-0'
           }`}
         >

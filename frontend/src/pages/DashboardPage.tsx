@@ -71,7 +71,7 @@ export function DashboardPage({
           <p className="text-[15px] font-medium text-slate-500">
             Welcome, {getGreetingName(doctor.full_name)}
           </p>
-          <h1 className="mt-2 text-4xl leading-[1.1] font-extrabold tracking-tight text-slate-950 sm:text-[46px]">
+          <h1 className="mt-2 text-3xl leading-[1.12] font-extrabold tracking-tight text-slate-950 sm:text-4xl lg:text-[46px]">
             AI-Powered
             <br />
             <span className="text-[#065e2e]">Radiology Analysis</span>
@@ -107,7 +107,7 @@ export function DashboardPage({
             handleFile(e.dataTransfer.files?.[0])
           }}
           onClick={() => fileInputRef.current?.click()}
-          className={`flex cursor-pointer flex-col items-center justify-center rounded-[18px] border-2 border-dashed px-6 py-12 text-center transition ${
+          className={`flex cursor-pointer flex-col items-center justify-center rounded-[18px] border-2 border-dashed px-4 py-8 text-center transition sm:px-6 sm:py-12 ${
             dragging
               ? 'border-[#065e2e] bg-emerald-50/90'
               : 'border-[#b9cbbd] bg-[#f4f8f5] hover:border-[#0b7a3d] hover:bg-emerald-50/50'
@@ -189,7 +189,7 @@ export function DashboardPage({
       )}
 
       {!loading && data && (
-        <section className="rounded-[22px] border border-[#c7d6cd] bg-white p-6 shadow-[0_8px_24px_rgba(6,55,28,0.07)]">
+        <section className="rounded-[22px] border border-[#c7d6cd] bg-white p-4 shadow-[0_8px_24px_rgba(6,55,28,0.07)] sm:p-6">
           <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
             <div>
               <h3 className="text-base font-bold text-slate-900">Recent Examinations</h3>
@@ -222,8 +222,8 @@ export function DashboardPage({
               No examinations analysed yet. Drop a chest X-ray above to run your first scan.
             </p>
           ) : (
-            <div className="overflow-x-auto">
-              <table className="w-full text-left text-xs">
+            <div className="-mx-1 overflow-x-auto px-1">
+              <table className="w-full min-w-[540px] text-left text-xs">
                 <thead className="border-b border-slate-100 text-[10px] font-semibold tracking-wider text-slate-400 uppercase">
                   <tr>
                     <th className="pb-3 pr-4">Exam ID</th>

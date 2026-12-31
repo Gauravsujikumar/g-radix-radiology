@@ -6,9 +6,11 @@ import {
   FileText,
   Home,
   LogOut,
+  Menu,
   ScanLine,
   Search,
   UserPlus,
+  X,
 } from 'lucide-react'
 import type { Doctor } from '../types'
 
@@ -62,6 +64,7 @@ export function Layout({
   const [searchVal, setSearchVal] = useState('')
   const [menuOpen, setMenuOpen] = useState(false)
   const [bellOpen, setBellOpen] = useState(false)
+  const [mobileNavOpen, setMobileNavOpen] = useState(false)
   const menuRef = useRef<HTMLDivElement>(null)
   const bellRef = useRef<HTMLDivElement>(null)
 
@@ -83,12 +86,21 @@ export function Layout({
   }
 
   return (
-    <div className="flex min-h-screen bg-[#e3ece7]">
-      {/* Clean White G-RADIX Sidebar with crisp partition border */}
+    <div className="flex min-h-screen w-full overflow-x-clip bg-[#e3ece7]">
+      {/* Mobile Drawer Backdrop */}
+      {mobileNavOpen && (
+        <div
+          className="fixed inset-0 z-30 bg-slate-950/40 backdrop-blur-[2px] lg:hidden"
+          onClick={() => setMobileNavOpen(false)}
+          aria-hidden="true"
+        />
+      )}
+
+      {/* Responsive G-RADIX Sidebar: slide-over drawer on mobile/tablet, fixed rail on desktop */}
       <aside
-        className={`fixed inset-y-0 left-0 z-30 flex w-[236px] flex-col overflow-hidden border-r border-[#c7d6cd] bg-white shadow-[4px_0_24px_rgba(6,55,28,0.06)] transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] ${
-          revealed ? 'translate-x-0 opacity-100' : '-translate-x-6 opacity-0'
-        }`}
+        className={`fixed inset-y-0 left-0 z-40 flex w-[236px] max-w-[82vw] flex-col overflow-hidden border-r border-[#c7d6cd] bg-white shadow-[4px_0_24px_rgba(6,55,28,0.08)] transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] lg:z-30 lg:duration-700 ${
+          mobileNavOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
+        } ${revealed ? 'lg:opacity-100' : 'lg:-translate-x-6 lg:opacity-0'}`}
       >
         {/* Subtle Bottom-Left Mint Wave Decoration */}
         <svg
@@ -102,17 +114,28 @@ export function Layout({
         </svg>
 
         {/* Official G-RADIX Logo directly on white */}
-        <div className="relative z-10 px-5 pt-6 pb-7">
+        <div className="relative z-10 flex items-center justify-between px-5 pt-6 pb-7">
           <button
             type="button"
-            onClick={() => onNavigate('dashboard')}
-            className="flex w-full items-center focus:outline-none"
+            onClick={() => {
+              onNavigate('dashboard')
+              setMobileNavOpen(false)
+            }}
+            className="flex min-w-0 items-center focus:outline-none"
           >
             <img
               src="/branding/gradix-logo-transparent.png"
               alt="G-RADIX Radiology AI"
-              className="h-11 w-auto max-w-full object-contain"
+              className="h-10 w-auto max-w-full object-contain sm:h-11"
             />
+          </button>
+          <button
+            type="button"
+            onClick={() => setMobileNavOpen(false)}
+            className="ml-2 rounded-lg p-1.5 text-slate-500 hover:bg-emerald-50 hover:text-[#065e2e] lg:hidden"
+            aria-label="Close navigation menu"
+          >
+            <X className="h-5 w-5" />
           </button>
         </div>
 
@@ -125,7 +148,10 @@ export function Layout({
               <button
                 key={key}
                 type="button"
-                onClick={() => onNavigate(key)}
+                onClick={() => {
+                  onNavigate(key)
+                  setMobileNavOpen(false)
+                }}
                 className={`group flex w-full items-center gap-3 rounded-xl px-4 py-3 text-[13.5px] font-semibold transition-all ${
                   active
                     ? 'bg-[#065e2e] text-white shadow-[0_6px_16px_rgba(6,94,46,0.22)]'
@@ -156,37 +182,53 @@ export function Layout({
         </div>
       </aside>
 
-      {/* Main Content Area */}
-      <div className="ml-[236px] flex min-h-screen flex-1 flex-col">
-        {/* Clean Top Bar with crisp partition border */}
-        <header className="sticky top-0 z-20 flex h-[72px] items-center justify-between border-b border-[#c9d8cf] bg-white/95 px-8 shadow-[0_2px_12px_rgba(6,55,28,0.04)] backdrop-blur-md">
-          <div className="min-w-0">
-            {activeRoute !== 'dashboard' ? (
-              <>
-                <h1 className="truncate text-[17px] font-bold tracking-tight text-slate-900">
-                  {pageTitle}
-                </h1>
-                {pageSubtitle && (
-                  <p className="truncate text-[11.5px] text-slate-500">{pageSubtitle}</p>
-                )}
-              </>
-            ) : (
-              <div />
-            )}
+      {/* Main Content Area — full width on mobile/tablet, offset by sidebar on desktop */}
+      <div className="flex min-h-screen w-full min-w-0 flex-1 flex-col lg:ml-[236px]">
+        {/* Clean Top Bar with mobile hamburger menu */}
+        <header className="sticky top-0 z-20 flex h-[64px] items-center justify-between gap-2 border-b border-[#c9d8cf] bg-white/95 px-3.5 shadow-[0_2px_12px_rgba(6,55,28,0.04)] backdrop-blur-md sm:px-6 lg:h-[72px] lg:px-8">
+          <div className="flex min-w-0 items-center gap-2.5">
+            <button
+              type="button"
+              onClick={() => setMobileNavOpen(true)}
+              className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-[#c7d6cd] bg-[#f4f8f5] text-[#065e2e] transition hover:bg-emerald-50 lg:hidden"
+              aria-label="Open navigation menu"
+            >
+              <Menu className="h-5 w-5" />
+            </button>
+            <div className="min-w-0">
+              {activeRoute !== 'dashboard' ? (
+                <>
+                  <h1 className="truncate text-[15px] font-bold tracking-tight text-slate-900 sm:text-[17px]">
+                    {pageTitle}
+                  </h1>
+                  {pageSubtitle && (
+                    <p className="hidden truncate text-[11.5px] text-slate-500 sm:block">
+                      {pageSubtitle}
+                    </p>
+                  )}
+                </>
+              ) : (
+                <img
+                  src="/branding/gradix-logo-transparent.png"
+                  alt="G-RADIX"
+                  className="h-8 w-auto object-contain lg:hidden"
+                />
+              )}
+            </div>
           </div>
 
-          <div className="flex shrink-0 items-center gap-4">
-            {headerRight}
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-3 lg:gap-4">
+            <div className="hidden sm:block">{headerRight}</div>
 
             {/* Search Pill */}
-            <form onSubmit={handleSearch} className="relative hidden sm:block">
+            <form onSubmit={handleSearch} className="relative hidden md:block">
               <Search className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-slate-400" />
               <input
                 type="text"
                 value={searchVal}
                 onChange={(e) => setSearchVal(e.target.value)}
                 placeholder="Search..."
-                className="w-[220px] rounded-full border border-[#c7d6cd] bg-[#f3f7f4] py-2 pr-4 pl-10 text-xs text-slate-800 outline-none transition placeholder:text-slate-400 focus:w-[260px] focus:border-[#0b7a3d] focus:bg-white focus:ring-2 focus:ring-emerald-500/15"
+                className="w-[180px] rounded-full border border-[#c7d6cd] bg-[#f3f7f4] py-2 pr-4 pl-10 text-xs text-slate-800 outline-none transition placeholder:text-slate-400 focus:w-[240px] focus:border-[#0b7a3d] focus:bg-white focus:ring-2 focus:ring-emerald-500/15 lg:w-[220px] lg:focus:w-[260px]"
               />
             </form>
 
@@ -202,7 +244,7 @@ export function Layout({
                 <span className="absolute top-1.5 right-1.5 h-2 w-2 rounded-full bg-[#3fb619] ring-2 ring-white" />
               </button>
               {bellOpen && (
-                <div className="absolute right-0 mt-2 w-72 rounded-2xl border border-slate-100 bg-white p-4 shadow-[0_14px_38px_rgba(15,23,42,0.1)]">
+                <div className="absolute right-0 mt-2 w-72 max-w-[calc(100vw-2rem)] rounded-2xl border border-slate-100 bg-white p-4 shadow-[0_14px_38px_rgba(15,23,42,0.1)]">
                   <p className="text-xs font-bold text-slate-900">Clinical Alerts</p>
                   <p className="mt-1.5 text-[11.5px] leading-relaxed text-slate-500">
                     All AI outputs are draft decision-support aids requiring qualified radiologist
@@ -262,7 +304,7 @@ export function Layout({
         </header>
 
         <main
-          className={`flex-1 px-8 py-6 transition-all delay-75 duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+          className={`min-w-0 flex-1 px-3.5 py-4 transition-all delay-75 duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] sm:px-6 sm:py-5 lg:px-8 lg:py-6 ${
             revealed ? 'translate-y-0 opacity-100' : 'translate-y-4 opacity-0'
           }`}
         >

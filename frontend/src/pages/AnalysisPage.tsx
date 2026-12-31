@@ -779,7 +779,7 @@ export function AnalysisPage({ examUid, originLabel = 'Dashboard', onBack }: Ana
                 <div className="grid grid-cols-2 gap-3 p-3">
                   <div className="space-y-1">
                     <div className="flex justify-center rounded-xl border border-emerald-200 bg-black p-1">
-                      <div className="relative aspect-square h-32 overflow-hidden rounded-lg">
+                      <div className="relative aspect-square w-full max-w-[136px] overflow-hidden rounded-lg sm:h-32 sm:w-auto">
                         {healthyRef?.image_url && (
                           <img src={healthyRef.image_url} alt="Healthy Reference" className="block h-full w-full object-fill" />
                         )}
@@ -803,7 +803,7 @@ export function AnalysisPage({ examUid, originLabel = 'Dashboard', onBack }: Ana
 
                   <div className="space-y-1">
                     <div className="flex justify-center rounded-xl border border-rose-200 bg-black p-1">
-                      <div className="relative aspect-square h-32 overflow-hidden rounded-lg">
+                      <div className="relative aspect-square w-full max-w-[136px] overflow-hidden rounded-lg sm:h-32 sm:w-auto">
                         {exam.xray_url && (
                           <img src={exam.xray_url} alt="Patient Scan" className="block h-full w-full object-fill" />
                         )}
