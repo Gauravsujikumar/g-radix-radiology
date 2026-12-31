@@ -1,0 +1,108 @@
+{
+  "labels": [
+    "No Finding",
+    "Enlarged Cardiomediastinum",
+    "Cardiomegaly",
+    "Lung Opacity",
+    "Lung Lesion",
+    "Edema",
+    "Consolidation",
+    "Pneumonia",
+    "Atelectasis",
+    "Pneumothorax",
+    "Pleural Effusion",
+    "Pleural Other",
+    "Fracture",
+    "Support Devices"
+  ],
+  "uncertainty_policy": "zeros",
+  "split_strategy": "GroupShuffleSplit on patient_id (70/15/15, seed=42)",
+  "label_source": "Negation-aware CheXpert-style rule extraction from IU X-Ray reports (weak supervision)",
+  "split_image_counts": {
+    "train": 4133,
+    "val": 888,
+    "test": 888
+  },
+  "split_study_counts": {
+    "train": 2067,
+    "val": 444,
+    "test": 444
+  },
+  "split_patient_counts": {
+    "train": 2067,
+    "val": 444,
+    "test": 444
+  },
+  "positive_counts_by_split": {
+    "No Finding": {
+      "train": 1321,
+      "val": 285,
+      "test": 275
+    },
+    "Enlarged Cardiomediastinum": {
+      "train": 4,
+      "val": 0,
+      "test": 1
+    },
+    "Cardiomegaly": {
+      "train": 128,
+      "val": 25,
+      "test": 19
+    },
+    "Lung Opacity": {
+      "train": 274,
+      "val": 61,
+      "test": 69
+    },
+    "Lung Lesion": {
+      "train": 273,
+      "val": 55,
+      "test": 62
+    },
+    "Edema": {
+      "train": 19,
+      "val": 4,
+      "test": 5
+    },
+    "Consolidation": {
+      "train": 9,
+      "val": 2,
+      "test": 8
+    },
+    "Pneumonia": {
+      "train": 15,
+      "val": 1,
+      "test": 1
+    },
+    "Atelectasis": {
+      "train": 112,
+      "val": 22,
+      "test": 22
+    },
+    "Pneumothorax": {
+      "train": 7,
+      "val": 2,
+      "test": 4
+    },
+    "Pleural Effusion": {
+      "train": 74,
+      "val": 7,
+      "test": 16
+    },
+    "Pleural Other": {
+      "train": 19,
+      "val": 3,
+      "test": 0
+    },
+    "Fracture": {
+      "train": 35,
+      "val": 14,
+      "test": 18
+    },
+    "Support Devices": {
+      "train": 143,
+      "val": 33,
+      "test": 37
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "raw_rows": 5910,
+  "unique_studies_raw": 2955,
+  "unique_patients_raw": 2955,
+  "corrupted_images": 0,
+  "empty_reports": 0,
+  "exact_duplicates_removed": 1,
+  "cross_study_duplicate_hashes": 0,
+  "clean_rows_retained": 5909,
+  "clean_unique_studies": 2955,
+  "clean_unique_patients": 2955,
+  "image_modes": {
+    "RGB": 5910
+  }
+}

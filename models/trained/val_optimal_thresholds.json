@@ -1,0 +1,35 @@
+{
+  "primary_model": "logreg_clear_768",
+  "thresholds": {
+    "No Finding": 0.23,
+    "Enlarged Cardiomediastinum": 0.5,
+    "Cardiomegaly": 0.79,
+    "Lung Opacity": 0.79,
+    "Lung Lesion": 0.57,
+    "Edema": 0.89,
+    "Consolidation": 0.9,
+    "Pneumonia": 0.3,
+    "Atelectasis": 0.88,
+    "Pneumothorax": 0.15,
+    "Pleural Effusion": 0.9,
+    "Pleural Other": 0.71,
+    "Fracture": 0.77,
+    "Support Devices": 0.74
+  },
+  "sfr_thresholds": {
+    "No Finding": 0.24,
+    "Enlarged Cardiomediastinum": 0.5,
+    "Cardiomegaly": 0.71,
+    "Lung Opacity": 0.75,
+    "Lung Lesion": 0.59,
+    "Edema": 0.9,
+    "Consolidation": 0.9,
+    "Pneumonia": 0.1,
+    "Atelectasis": 0.73,
+    "Pneumothorax": 0.1,
+    "Pleural Effusion": 0.89,
+    "Pleural Other": 0.79,
+    "Fracture": 0.69,
+    "Support Devices": 0.66
+  }
+}

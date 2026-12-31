@@ -1,0 +1,24 @@
+{
+  "study_id": "CXR3012_IM-1390",
+  "label": "Verified Healthy Frontal PA Reference",
+  "dataset": "IU X-Ray (held-out test split)",
+  "report_excerpt": "The cardiomediastinal silhouette is normal in size and contour. The lungs are clear without focal airspace opacity, pleural effusion, or pneumothorax. The osseous structures are intact.",
+  "image_url": "/api/files/reference/healthy_cxr.png",
+  "contour_url": "/api/files/reference/healthy_contours.png",
+  "cardiothoracic_ratio": 0.407,
+  "ctr_status": "Normal (< 0.50)",
+  "probabilities": {
+    "Atelectasis": 0.0012,
+    "Consolidation": 0.0182,
+    "Pneumothorax": 0.0385,
+    "Edema": 0.0,
+    "Pleural Effusion": 0.0009,
+    "Pneumonia": 0.0003,
+    "Pleural Other": 0.0183,
+    "Cardiomegaly": 0.0003,
+    "Lung Lesion": 0.0006,
+    "Fracture": 0.0235,
+    "Lung Opacity": 0.0113,
+    "Enlarged Cardiomediastinum": 0.0065
+  }
+}

@@ -1,0 +1,4286 @@
+{
+  "No Finding": {
+    "top_positive": [
+      {
+        "rank": 1,
+        "concept_idx": 307107,
+        "concept": "mild or early pulmonary fibrosis suspected",
+        "alignment": 0.2912
+      },
+      {
+        "rank": 2,
+        "concept_idx": 71744,
+        "concept": "interstitial markings of the lungs are normal",
+        "alignment": 0.2854
+      },
+      {
+        "rank": 3,
+        "concept_idx": 351682,
+        "concept": "no interstitial abnormalities are noted",
+        "alignment": 0.2813
+      },
+      {
+        "rank": 4,
+        "concept_idx": 157318,
+        "concept": "no interstitial edema or dense consolidation",
+        "alignment": 0.2743
+      },
+      {
+        "rank": 5,
+        "concept_idx": 168839,
+        "concept": "interstitium is mildly prominent with peribronchial cuffing",
+        "alignment": 0.274
+      },
+      {
+        "rank": 6,
+        "concept_idx": 331997,
+        "concept": "pulmonary interstitial markings are minimally prominent",
+        "alignment": 0.2734
+      },
+      {
+        "rank": 7,
+        "concept_idx": 212021,
+        "concept": "slight interstitial abnormality with peribronchial cuffing",
+        "alignment": 0.2732
+      },
+      {
+        "rank": 8,
+        "concept_idx": 75709,
+        "concept": "minimal interstitial markings",
+        "alignment": 0.2707
+      },
+      {
+        "rank": 9,
+        "concept_idx": 34800,
+        "concept": "prominence of pulmonary interstitial markings has cleared",
+        "alignment": 0.2697
+      },
+      {
+        "rank": 10,
+        "concept_idx": 161707,
+        "concept": "interstitial markings remain prominent",
+        "alignment": 0.2677
+      },
+      {
+        "rank": 11,
+        "concept_idx": 145878,
+        "concept": "no advanced congestive pulmonary vascular pattern",
+        "alignment": 0.2676
+      },
+      {
+        "rank": 12,
+        "concept_idx": 5342,
+        "concept": "mild interstitial markings",
+        "alignment": 0.266
+      },
+      {
+        "rank": 13,
+        "concept_idx": 201638,
+        "concept": "interstitial markings persist",
+        "alignment": 0.2659
+      },
+      {
+        "rank": 14,
+        "concept_idx": 223959,
+        "concept": "pulmonary interstitial markings appear less prominent",
+        "alignment": 0.2657
+      },
+      {
+        "rank": 15,
+        "concept_idx": 304792,
+        "concept": "no advanced congestive pattern in pulmonary vasculature",
+        "alignment": 0.2645
+      },
+      {
+        "rank": 16,
+        "concept_idx": 266836,
+        "concept": "interstitial markings are accentuated",
+        "alignment": 0.2645
+      },
+      {
+        "rank": 17,
+        "concept_idx": 318583,
+        "concept": "the pulmonary interstitium is mildly prominent with peribronchial cuffing",
+        "alignment": 0.2645
+      },
+      {
+        "rank": 18,
+        "concept_idx": 53080,
+        "concept": "interstitial markings are prominent bilaterally",
+        "alignment": 0.2643
+      },
+      {
+        "rank": 19,
+        "concept_idx": 294898,
+        "concept": "peribronchial cuffing and markings of interstitial structures",
+        "alignment": 0.2638
+      },
+      {
+        "rank": 20,
+        "concept_idx": 346440,
+        "concept": "mild prominence of interstitial markings likely reflects high contrast film technique",
+        "alignment": 0.2638
+      },
+      {
+        "rank": 21,
+        "concept_idx": 243557,
+        "concept": "minimal prominence of pulmonary interstitial markings",
+        "alignment": 0.2631
+      },
+      {
+        "rank": 22,
+        "concept_idx": 293148,
+        "concept": "interstitial markings remain mildly prominent",
+        "alignment": 0.263
+      },
+      {
+        "rank": 23,
+        "concept_idx": 249191,
+        "concept": "some minimal prominence of the pulmonary interstitial markings",
+        "alignment": 0.2628
+      },
+      {
+        "rank": 24,
+        "concept_idx": 269074,
+        "concept": "thoracic spine shows no evidence of compression deformity or malalignment",
+        "alignment": 0.2627
+      },
+      {
+        "rank": 25,
+        "concept_idx": 4042,
+        "concept": "very mild interstitial process with peribronchial cuffing",
+        "alignment": 0.2622
+      }
+    ],
+    "top_negative": [
+      {
+        "rank": 1,
+        "concept_idx": 498,
+        "concept": "stable right basilar opacity compatible with known lung mass",
+        "alignment": -0.3123
+      },
+      {
+        "rank": 2,
+        "concept_idx": 202770,
+        "concept": "right lung base opacity consistent with patient's known mass",
+        "alignment": -0.3117
+      },
+      {
+        "rank": 3,
+        "concept_idx": 216017,
+        "concept": "interval placement of a fiducial in the right lower lung with surrounding ground-glass opacity representing hemorrhage",
+        "alignment": -0.3085
+      },
+      {
+        "rank": 4,
+        "concept_idx": 77989,
+        "concept": "fiducial seeds within a right lower lobe lesion and left lower lobe lesion with surrounding ill-defined opacity",
+        "alignment": -0.3006
+      },
+      {
+        "rank": 5,
+        "concept_idx": 343518,
+        "concept": "known superior segment right lower lobe lung nodule with surrounding post-procedural hemorrhage",
+        "alignment": -0.2995
+      },
+      {
+        "rank": 6,
+        "concept_idx": 222700,
+        "concept": "stable right basilar opacity compatible with patient's known lung mass",
+        "alignment": -0.2968
+      },
+      {
+        "rank": 7,
+        "concept_idx": 59633,
+        "concept": "underlying known lesion with superimposed atelectasis",
+        "alignment": -0.2946
+      },
+      {
+        "rank": 8,
+        "concept_idx": 220322,
+        "concept": "multiple pulmonary nodules and known right lower lobe mass not clearly visualized",
+        "alignment": -0.294
+      },
+      {
+        "rank": 9,
+        "concept_idx": 57972,
+        "concept": "right lower lung opacity increased, likely hemorrhage post-biopsy",
+        "alignment": -0.291
+      },
+      {
+        "rank": 10,
+        "concept_idx": 38484,
+        "concept": "opacity projecting over the lingula likely reflects components of post-obstructive pneumonia as well as edema/hemorrhage from recent procedure",
+        "alignment": -0.2884
+      },
+      {
+        "rank": 11,
+        "concept_idx": 168940,
+        "concept": "pleural base calcification as seen on prior ct accounts for opacity overlying the right mid to lower lung",
+        "alignment": -0.2869
+      },
+      {
+        "rank": 12,
+        "concept_idx": 108382,
+        "concept": "known right lower lobe mass not clearly depicted",
+        "alignment": -0.2866
+      },
+      {
+        "rank": 13,
+        "concept_idx": 74843,
+        "concept": "patient has known multiple lung mets",
+        "alignment": -0.2865
+      },
+      {
+        "rank": 14,
+        "concept_idx": 273274,
+        "concept": "known heterogeneous mass with areas of cavitations in the superior segment of the right lower lobe",
+        "alignment": -0.2853
+      },
+      {
+        "rank": 15,
+        "concept_idx": 141255,
+        "concept": "persistent right basilar opacity consistent with known mass",
+        "alignment": -0.2852
+      },
+      {
+        "rank": 16,
+        "concept_idx": 88545,
+        "concept": "right lower lobe opacity due to known mass and nodules",
+        "alignment": -0.2847
+      },
+      {
+        "rank": 17,
+        "concept_idx": 332768,
+        "concept": "right mid and lower lung opacity stable, part of which represents a known lung mass",
+        "alignment": -0.2823
+      },
+      {
+        "rank": 18,
+        "concept_idx": 211460,
+        "concept": "known right base mass not well depicted",
+        "alignment": -0.2818
+      },
+      {
+        "rank": 19,
+        "concept_idx": 226443,
+        "concept": "bibasilar opacities reflecting metastases from known rectal cancer",
+        "alignment": -0.2801
+      },
+      {
+        "rank": 20,
+        "concept_idx": 245843,
+        "concept": "known right pulmonary mass and multiple pulmonary nodules better assessed on ct",
+        "alignment": -0.2801
+      },
+      {
+        "rank": 21,
+        "concept_idx": 45893,
+        "concept": "known multiple bilateral pulmonary metastases better visualized",
+        "alignment": -0.28
+      },
+      {
+        "rank": 22,
+        "concept_idx": 330905,
+        "concept": "multifocal regions of consolidation compatible with known metastatic lesions",
+        "alignment": -0.2797
+      },
+      {
+        "rank": 23,
+        "concept_idx": 217721,
+        "concept": "right basilar opacity compatible with known pleural mass",
+        "alignment": -0.2781
+      },
+      {
+        "rank": 24,
+        "concept_idx": 248443,
+        "concept": "consolidations in the right lung related to known malignancy",
+        "alignment": -0.2764
+      },
+      {
+        "rank": 25,
+        "concept_idx": 174867,
+        "concept": "multiple areas of cavitating infection and septic emboli",
+        "alignment": -0.2761
+      }
+    ]
+  },
+  "Enlarged Cardiomediastinum": {
+    "top_positive": [
+      {
+        "rank": 1,
+        "concept_idx": 15619,
+        "concept": "lordotic and supine positioning",
+        "alignment": 0.5416
+      },
+      {
+        "rank": 2,
+        "concept_idx": 108664,
+        "concept": "lordotic and rotated ap view",
+        "alignment": 0.5384
+      },
+      {
+        "rank": 3,
+        "concept_idx": 214684,
+        "concept": "suboptimal exam due to patient motion",
+        "alignment": 0.5335
+      },
+      {
+        "rank": 4,
+        "concept_idx": 118053,
+        "concept": "neck and upper chest obscured on lateral view",
+        "alignment": 0.5273
+      },
+      {
+        "rank": 5,
+        "concept_idx": 204157,
+        "concept": "accurate assessment of the cardiac silhouette is suboptimal",
+        "alignment": 0.5226
+      },
+      {
+        "rank": 6,
+        "concept_idx": 91828,
+        "concept": "suboptimally assessed retrocardiac space",
+        "alignment": 0.5225
+      },
+      {
+        "rank": 7,
+        "concept_idx": 86570,
+        "concept": "lordotic slightly rotated positioning",
+        "alignment": 0.5175
+      },
+      {
+        "rank": 8,
+        "concept_idx": 166721,
+        "concept": "study is suboptimal and underpenetrated",
+        "alignment": 0.5166
+      },
+      {
+        "rank": 9,
+        "concept_idx": 63722,
+        "concept": "suboptimal exam due to underpenetration",
+        "alignment": 0.5129
+      },
+      {
+        "rank": 10,
+        "concept_idx": 156445,
+        "concept": "underpenetration associated with soft tissue attenuation limits assessment",
+        "alignment": 0.5125
+      },
+      {
+        "rank": 11,
+        "concept_idx": 328047,
+        "concept": "respiratory motion and some suboptimal inspiratory effort",
+        "alignment": 0.5119
+      },
+      {
+        "rank": 12,
+        "concept_idx": 271428,
+        "concept": "suboptimal lateral view due to patient motion and overlying soft tissue",
+        "alignment": 0.5107
+      },
+      {
+        "rank": 13,
+        "concept_idx": 233081,
+        "concept": "suboptimal aeration of the left lower lobe",
+        "alignment": 0.5097
+      },
+      {
+        "rank": 14,
+        "concept_idx": 88247,
+        "concept": "underpenetration at the lower hemithorax",
+        "alignment": 0.5095
+      },
+      {
+        "rank": 15,
+        "concept_idx": 220165,
+        "concept": "low lung volumes with probable layering bilateral effusions",
+        "alignment": 0.509
+      },
+      {
+        "rank": 16,
+        "concept_idx": 166495,
+        "concept": "heart size at the upper limits of normal for a supine portable film",
+        "alignment": 0.5086
+      },
+      {
+        "rank": 17,
+        "concept_idx": 55244,
+        "concept": "suboptimal positioning resulting in crowding of the pulmonary vasculature and apparent mild cardiomegaly",
+        "alignment": 0.5081
+      },
+      {
+        "rank": 18,
+        "concept_idx": 255770,
+        "concept": "suboptimal radiograph secondary to patient positioning with obscuration of the left lower lobe",
+        "alignment": 0.5061
+      },
+      {
+        "rank": 19,
+        "concept_idx": 327411,
+        "concept": "suboptimal study due to underpenetration",
+        "alignment": 0.5061
+      },
+      {
+        "rank": 20,
+        "concept_idx": 46323,
+        "concept": "rotated lordotic positioning and low inspiratory volumes",
+        "alignment": 0.5046
+      },
+      {
+        "rank": 21,
+        "concept_idx": 47835,
+        "concept": "underpenetration of the lower chest, particularly on the left",
+        "alignment": 0.5042
+      },
+      {
+        "rank": 22,
+        "concept_idx": 13068,
+        "concept": "lordotic views accentuate the heart size and interstitial opacity",
+        "alignment": 0.5038
+      },
+      {
+        "rank": 23,
+        "concept_idx": 84374,
+        "concept": "suboptimal study due to underpenetration due to patient body habitus",
+        "alignment": 0.5034
+      },
+      {
+        "rank": 24,
+        "concept_idx": 295923,
+        "concept": "cardiac contour completely obscured",
+        "alignment": 0.503
+      },
+      {
+        "rank": 25,
+        "concept_idx": 24417,
+        "concept": "suboptimal study due to low lung volumes, patient body habitus, and overlying hardware",
+        "alignment": 0.503
+      }
+    ],
+    "top_negative": [
+      {
+        "rank": 1,
+        "concept_idx": 61933,
+        "concept": "right pneumonia has substantially improved",
+        "alignment": -0.4129
+      },
+      {
+        "rank": 2,
+        "concept_idx": 29807,
+        "concept": "right mid lung pleural abnormalities with adjacent parenchymal linear opacities have improved",
+        "alignment": -0.4069
+      },
+      {
+        "rank": 3,
+        "concept_idx": 190943,
+        "concept": "previous right lung pneumonia has essentially cleared",
+        "alignment": -0.3951
+      },
+      {
+        "rank": 4,
+        "concept_idx": 323758,
+        "concept": "right-sided pneumonia has substantially decreased in extent and severity",
+        "alignment": -0.3832
+      },
+      {
+        "rank": 5,
+        "concept_idx": 291935,
+        "concept": "known sternal wires and known right pectoral pacemaker in unchanged position",
+        "alignment": -0.3812
+      },
+      {
+        "rank": 6,
+        "concept_idx": 224440,
+        "concept": "new 7.7 cm elliptical cavitary/cystic lesion in superior segment right lower lobe",
+        "alignment": -0.3806
+      },
+      {
+        "rank": 7,
+        "concept_idx": 236545,
+        "concept": "large foci of consolidation in right upper, right lower, and left mid lungs",
+        "alignment": -0.3805
+      },
+      {
+        "rank": 8,
+        "concept_idx": 15469,
+        "concept": "pneumonia in the right upper lung zone has resolved",
+        "alignment": -0.3803
+      },
+      {
+        "rank": 9,
+        "concept_idx": 148242,
+        "concept": "extensive right, predominantly peripheral pneumonia significantly resolved",
+        "alignment": -0.3797
+      },
+      {
+        "rank": 10,
+        "concept_idx": 73597,
+        "concept": "consolidation in the upper aspect of the postoperative right lung continues to clear",
+        "alignment": -0.3793
+      },
+      {
+        "rank": 11,
+        "concept_idx": 158435,
+        "concept": "known right middle lobe mass is now more conspicuous",
+        "alignment": -0.3792
+      },
+      {
+        "rank": 12,
+        "concept_idx": 248031,
+        "concept": "postobstructive pneumonia in the right upper and lower lobes",
+        "alignment": -0.3792
+      },
+      {
+        "rank": 13,
+        "concept_idx": 208871,
+        "concept": "overall extent of the known right pneumonia is not substantially changed",
+        "alignment": -0.3786
+      },
+      {
+        "rank": 14,
+        "concept_idx": 339639,
+        "concept": "previous pneumonia, superior segment right lower lobe and posterior segment right upper lobe has resolved",
+        "alignment": -0.3782
+      },
+      {
+        "rank": 15,
+        "concept_idx": 192115,
+        "concept": "consolidation right midlung continues to improve",
+        "alignment": -0.3778
+      },
+      {
+        "rank": 16,
+        "concept_idx": 355664,
+        "concept": "right endobronchial stent remains in similar position",
+        "alignment": -0.3751
+      },
+      {
+        "rank": 17,
+        "concept_idx": 77695,
+        "concept": "pneumonia has largely cleared from the right lung",
+        "alignment": -0.3736
+      },
+      {
+        "rank": 18,
+        "concept_idx": 178343,
+        "concept": "right lung and right pleural surfaces are clear",
+        "alignment": -0.3732
+      },
+      {
+        "rank": 19,
+        "concept_idx": 166446,
+        "concept": "pre-existing massive right pneumonia has almost completely resolved",
+        "alignment": -0.3729
+      },
+      {
+        "rank": 20,
+        "concept_idx": 185310,
+        "concept": "right lower lobe superior segment consolidation has substantially resolved",
+        "alignment": -0.3729
+      },
+      {
+        "rank": 21,
+        "concept_idx": 223193,
+        "concept": "right pectoral port a cart remains in situ",
+        "alignment": -0.372
+      },
+      {
+        "rank": 22,
+        "concept_idx": 37623,
+        "concept": "extensive right lung pneumonia almost completely resolved",
+        "alignment": -0.3717
+      },
+      {
+        "rank": 23,
+        "concept_idx": 219212,
+        "concept": "right pectoral infusion port terminates at cavoatrial junction",
+        "alignment": -0.3695
+      },
+      {
+        "rank": 24,
+        "concept_idx": 98763,
+        "concept": "right lung remains inflated and is grossly clear",
+        "alignment": -0.3692
+      },
+      {
+        "rank": 25,
+        "concept_idx": 147220,
+        "concept": "pneumothorax exaggerates the extent of residual consolidation in the right mid and lower lung zone",
+        "alignment": -0.3682
+      }
+    ]
+  },
+  "Cardiomegaly": {
+    "top_positive": [
+      {
+        "rank": 1,
+        "concept_idx": 269145,
+        "concept": "heart size unchanged including cardiomegaly and bilateral atrial enlargement",
+        "alignment": 0.6064
+      },
+      {
+        "rank": 2,
+        "concept_idx": 272154,
+        "concept": "cardiac silhouette is substantially larger due to progressive cardiomegaly and likely pericardial effusion",
+        "alignment": 0.5926
+      },
+      {
+        "rank": 3,
+        "concept_idx": 252637,
+        "concept": "severe cardiomegaly and/or pericardial effusion is bigger today than it was on one ___",
+        "alignment": 0.5853
+      },
+      {
+        "rank": 4,
+        "concept_idx": 249375,
+        "concept": "no relevant change in appearance of the massively enlarged cardiac silhouette",
+        "alignment": 0.5793
+      },
+      {
+        "rank": 5,
+        "concept_idx": 149828,
+        "concept": "the cardiomediastinal silhouette is stable, consistent with at least moderate cardiomegaly",
+        "alignment": 0.5776
+      },
+      {
+        "rank": 6,
+        "concept_idx": 132451,
+        "concept": "severe cardiomegaly is smaller",
+        "alignment": 0.5774
+      },
+      {
+        "rank": 7,
+        "concept_idx": 77503,
+        "concept": "severe cardiomegaly and/or pericardial effusion is chronic",
+        "alignment": 0.577
+      },
+      {
+        "rank": 8,
+        "concept_idx": 195275,
+        "concept": "severe cardiomegaly minimally improved",
+        "alignment": 0.5756
+      },
+      {
+        "rank": 9,
+        "concept_idx": 143013,
+        "concept": "cardiac silhouette size is unchanged and moderately enlarged",
+        "alignment": 0.5751
+      },
+      {
+        "rank": 10,
+        "concept_idx": 136654,
+        "concept": "severe cardiomegaly and/or pericardial effusion increased",
+        "alignment": 0.5727
+      },
+      {
+        "rank": 11,
+        "concept_idx": 346298,
+        "concept": "moderate to severe enlargement of cardiac silhouette is stable but there is no edema",
+        "alignment": 0.5726
+      },
+      {
+        "rank": 12,
+        "concept_idx": 37264,
+        "concept": "heart size is grossly unchanged, without frank cardiomegaly",
+        "alignment": 0.5723
+      },
+      {
+        "rank": 13,
+        "concept_idx": 114161,
+        "concept": "severe cardiomegaly with predominant enlargement of the right heart",
+        "alignment": 0.5721
+      },
+      {
+        "rank": 14,
+        "concept_idx": 27809,
+        "concept": "heart remains enlarged, most likely reflecting cardiomegaly",
+        "alignment": 0.5716
+      },
+      {
+        "rank": 15,
+        "concept_idx": 192636,
+        "concept": "severe cardiomegaly is somewhat smaller",
+        "alignment": 0.5716
+      },
+      {
+        "rank": 16,
+        "concept_idx": 256403,
+        "concept": "severe cardiomegaly has also improved",
+        "alignment": 0.5711
+      },
+      {
+        "rank": 17,
+        "concept_idx": 54051,
+        "concept": "severe cardiomegaly has improved slightly",
+        "alignment": 0.5706
+      },
+      {
+        "rank": 18,
+        "concept_idx": 357313,
+        "concept": "severe cardiomegaly has minimally increased",
+        "alignment": 0.5706
+      },
+      {
+        "rank": 19,
+        "concept_idx": 128329,
+        "concept": "moderate cardiomegaly has increased in size",
+        "alignment": 0.5703
+      },
+      {
+        "rank": 20,
+        "concept_idx": 180020,
+        "concept": "severe cardiomegaly is grossly unchanged",
+        "alignment": 0.5695
+      },
+      {
+        "rank": 21,
+        "concept_idx": 89512,
+        "concept": "cardiac silhouette is enlarged and has increased slightly in size",
+        "alignment": 0.5687
+      },
+      {
+        "rank": 22,
+        "concept_idx": 133837,
+        "concept": "cardiomediastinal silhouette is unchanged with stable cardiomegaly",
+        "alignment": 0.5673
+      },
+      {
+        "rank": 23,
+        "concept_idx": 310388,
+        "concept": "severe cardiomegaly is long-standing",
+        "alignment": 0.567
+      },
+      {
+        "rank": 24,
+        "concept_idx": 145347,
+        "concept": "severe cardiomegaly with particularly right atrial and/or right ventricular enlargement",
+        "alignment": 0.5665
+      },
+      {
+        "rank": 25,
+        "concept_idx": 22265,
+        "concept": "severe cardiomegaly has improved",
+        "alignment": 0.5661
+      }
+    ],
+    "top_negative": [
+      {
+        "rank": 1,
+        "concept_idx": 101095,
+        "concept": "left lung and left hemithorax appear unremarkable",
+        "alignment": -0.3859
+      },
+      {
+        "rank": 2,
+        "concept_idx": 105334,
+        "concept": "opacification of the left hemithorax sparing the left lung apex, suggestive of increased atelectasis and large left pleural effusion",
+        "alignment": -0.3776
+      },
+      {
+        "rank": 3,
+        "concept_idx": 247799,
+        "concept": "left hemithorax completely opacified with ipsilateral shift",
+        "alignment": -0.3678
+      },
+      {
+        "rank": 4,
+        "concept_idx": 208902,
+        "concept": "almost complete collapse of the left lung, sparing left lung apex",
+        "alignment": -0.3577
+      },
+      {
+        "rank": 5,
+        "concept_idx": 58176,
+        "concept": "hyperdensities seen below the left hemidiaphragm",
+        "alignment": -0.3556
+      },
+      {
+        "rank": 6,
+        "concept_idx": 85132,
+        "concept": "left hemithorax unchanged and unremarkable",
+        "alignment": -0.3527
+      },
+      {
+        "rank": 7,
+        "concept_idx": 94030,
+        "concept": "left hemithorax completely opacified",
+        "alignment": -0.3498
+      },
+      {
+        "rank": 8,
+        "concept_idx": 47113,
+        "concept": "left hemithorax remains unchanged and within normal limits",
+        "alignment": -0.3491
+      },
+      {
+        "rank": 9,
+        "concept_idx": 327845,
+        "concept": "left hemithorax demonstrates expected changes of volume loss",
+        "alignment": -0.3488
+      },
+      {
+        "rank": 10,
+        "concept_idx": 133274,
+        "concept": "left hemithorax is completely opacified",
+        "alignment": -0.3459
+      },
+      {
+        "rank": 11,
+        "concept_idx": 334453,
+        "concept": "consolidation at the level of the left hilus and left lung apex",
+        "alignment": -0.3455
+      },
+      {
+        "rank": 12,
+        "concept_idx": 337206,
+        "concept": "superior portion of left hemithorax diffusely opacified due to layering pleural effusion",
+        "alignment": -0.3455
+      },
+      {
+        "rank": 13,
+        "concept_idx": 310933,
+        "concept": "left upper lung previously fluid-filled cystic abnormality is now evacuated",
+        "alignment": -0.345
+      },
+      {
+        "rank": 14,
+        "concept_idx": 252209,
+        "concept": "left hemithorax unremarkable",
+        "alignment": -0.3447
+      },
+      {
+        "rank": 15,
+        "concept_idx": 89032,
+        "concept": "scoliosis of the thoracolumbar spine is re-demonstrated",
+        "alignment": -0.3441
+      },
+      {
+        "rank": 16,
+        "concept_idx": 145020,
+        "concept": "left lung, left pleural space, hilus and the left mediastinal contours are normal",
+        "alignment": -0.344
+      },
+      {
+        "rank": 17,
+        "concept_idx": 27266,
+        "concept": "left hemithorax excluded from the image",
+        "alignment": -0.3439
+      },
+      {
+        "rank": 18,
+        "concept_idx": 166092,
+        "concept": "partial left lung collapse due to mucus plugging",
+        "alignment": -0.3435
+      },
+      {
+        "rank": 19,
+        "concept_idx": 127268,
+        "concept": "left upper lobe is completely collapsed",
+        "alignment": -0.342
+      },
+      {
+        "rank": 20,
+        "concept_idx": 109810,
+        "concept": "left-sided hemithorax, normal pulmonary appearance as before",
+        "alignment": -0.3419
+      },
+      {
+        "rank": 21,
+        "concept_idx": 119417,
+        "concept": "left lung remains hyperinflated with atelectasis in the left lung base",
+        "alignment": -0.3405
+      },
+      {
+        "rank": 22,
+        "concept_idx": 127917,
+        "concept": "left upper and mid lung hyperlucent consistent with known emphysema",
+        "alignment": -0.3389
+      },
+      {
+        "rank": 23,
+        "concept_idx": 220134,
+        "concept": "left upper lobe collapse or left upper lobectomy changes are chronic",
+        "alignment": -0.3387
+      },
+      {
+        "rank": 24,
+        "concept_idx": 287333,
+        "concept": "air-fluid level seen in the left upper hemithorax, which appears longer in the frontal view than on the lateral view",
+        "alignment": -0.3385
+      },
+      {
+        "rank": 25,
+        "concept_idx": 126375,
+        "concept": "scoliosis of the thoracolumbar spine, convex to the right",
+        "alignment": -0.3384
+      }
+    ]
+  },
+  "Lung Opacity": {
+    "top_positive": [
+      {
+        "rank": 1,
+        "concept_idx": 281217,
+        "concept": "large bulla noted most pronounced in the right lung base",
+        "alignment": 0.3641
+      },
+      {
+        "rank": 2,
+        "concept_idx": 145521,
+        "concept": "bilateral airspace opacities increased on the left and right base",
+        "alignment": 0.3555
+      },
+      {
+        "rank": 3,
+        "concept_idx": 256537,
+        "concept": "multifocal bilateral atelectases, larger on the left lower lobe",
+        "alignment": 0.3524
+      },
+      {
+        "rank": 4,
+        "concept_idx": 268426,
+        "concept": "multifocal airspace opacities throughout the right and left lung bases",
+        "alignment": 0.3508
+      },
+      {
+        "rank": 5,
+        "concept_idx": 209890,
+        "concept": "bilateral airspace process, worse on the right than the left",
+        "alignment": 0.3491
+      },
+      {
+        "rank": 6,
+        "concept_idx": 180754,
+        "concept": "bilateral airspace opacities in the left lung and the right lower lobe",
+        "alignment": 0.3474
+      },
+      {
+        "rank": 7,
+        "concept_idx": 187717,
+        "concept": "bilateral airspace opacities throughout the mid and lower left lung and medial lower right lung",
+        "alignment": 0.3463
+      },
+      {
+        "rank": 8,
+        "concept_idx": 264088,
+        "concept": "consolidative abnormality at the right lung base",
+        "alignment": 0.3432
+      },
+      {
+        "rank": 9,
+        "concept_idx": 246802,
+        "concept": "bilateral multifocal heterogeneous lung opacities consistent with multifocal pneumonia",
+        "alignment": 0.343
+      },
+      {
+        "rank": 10,
+        "concept_idx": 145814,
+        "concept": "consolidative airspace opacity at the right base and in the left lower lung",
+        "alignment": 0.3429
+      },
+      {
+        "rank": 11,
+        "concept_idx": 338059,
+        "concept": "bilateral heterogeneous lung opacities with basilar predominance",
+        "alignment": 0.3426
+      },
+      {
+        "rank": 12,
+        "concept_idx": 224711,
+        "concept": "progressive multifocal infection",
+        "alignment": 0.3422
+      },
+      {
+        "rank": 13,
+        "concept_idx": 134780,
+        "concept": "bilateral heterogeneous opacification, left greater than right",
+        "alignment": 0.3417
+      },
+      {
+        "rank": 14,
+        "concept_idx": 186960,
+        "concept": "patchy infiltrate including fluffy nodular elements at the left base",
+        "alignment": 0.3414
+      },
+      {
+        "rank": 15,
+        "concept_idx": 102759,
+        "concept": "progressive heterogeneous opacification both lung bases",
+        "alignment": 0.3404
+      },
+      {
+        "rank": 16,
+        "concept_idx": 301365,
+        "concept": "persistent consolidative airspace process in the right mid to lower lung",
+        "alignment": 0.3397
+      },
+      {
+        "rank": 17,
+        "concept_idx": 241460,
+        "concept": "patchy airspace opacities at the medial right lung base, left peripheral lung, and left base",
+        "alignment": 0.3391
+      },
+      {
+        "rank": 18,
+        "concept_idx": 223377,
+        "concept": "multifocal consolidative opacities within the right lung and left lung base",
+        "alignment": 0.3389
+      },
+      {
+        "rank": 19,
+        "concept_idx": 134548,
+        "concept": "bilateral patchy opacities, worse on the left than on the right",
+        "alignment": 0.3382
+      },
+      {
+        "rank": 20,
+        "concept_idx": 307813,
+        "concept": "multifocal airspace disease, compatible with known septic emboli",
+        "alignment": 0.3381
+      },
+      {
+        "rank": 21,
+        "concept_idx": 119027,
+        "concept": "lingular and right basilar airspace opacities compatible with multifocal pneumonia",
+        "alignment": 0.3373
+      },
+      {
+        "rank": 22,
+        "concept_idx": 354424,
+        "concept": "rounded heterogeneous opacities in the left mid-to-lower lung and right mid and lower lung",
+        "alignment": 0.337
+      },
+      {
+        "rank": 23,
+        "concept_idx": 161608,
+        "concept": "bilateral basal densities most on the right",
+        "alignment": 0.3366
+      },
+      {
+        "rank": 24,
+        "concept_idx": 192409,
+        "concept": "multifocal areas of atelectasis in the bilateral mid and left lower lung regions",
+        "alignment": 0.3356
+      },
+      {
+        "rank": 25,
+        "concept_idx": 307341,
+        "concept": "bibasilar opacities on the right and on the periphery of the left base",
+        "alignment": 0.335
+      }
+    ],
+    "top_negative": [
+      {
+        "rank": 1,
+        "concept_idx": 255148,
+        "concept": "mediastinal structures and thoracic spine are partially obscured by stabilization rods and screws",
+        "alignment": -0.2584
+      },
+      {
+        "rank": 2,
+        "concept_idx": 80375,
+        "concept": "mediastinal silhouette shows an unfolded or dilated ascending aorta",
+        "alignment": -0.2494
+      },
+      {
+        "rank": 3,
+        "concept_idx": 61153,
+        "concept": "normal cardiomediastinal silhouette aside from an unfolded thoracic aorta",
+        "alignment": -0.2485
+      },
+      {
+        "rank": 4,
+        "concept_idx": 40722,
+        "concept": "cardiomediastinal silhouette appears normal aside from an unfolded thoracic aorta",
+        "alignment": -0.2379
+      },
+      {
+        "rank": 5,
+        "concept_idx": 108141,
+        "concept": "mediastinal silhouette shows unfolded aorta",
+        "alignment": -0.234
+      },
+      {
+        "rank": 6,
+        "concept_idx": 320927,
+        "concept": "cardiomediastinal silhouette appears unremarkable aside from an unfolded thoracic aorta",
+        "alignment": -0.2337
+      },
+      {
+        "rank": 7,
+        "concept_idx": 232523,
+        "concept": "cardiomediastinal silhouette is normal aside from an unfolded thoracic aorta",
+        "alignment": -0.2337
+      },
+      {
+        "rank": 8,
+        "concept_idx": 177704,
+        "concept": "cardiomediastinal silhouette appears within normal limits aside from aortic calcification and mildly unfolded aortic arch",
+        "alignment": -0.2335
+      },
+      {
+        "rank": 9,
+        "concept_idx": 80849,
+        "concept": "cardiomediastinal silhouette is unremarkable aside from an unfolded thoracic aorta",
+        "alignment": -0.2322
+      },
+      {
+        "rank": 10,
+        "concept_idx": 31854,
+        "concept": "cardiomediastinal silhouette appears normal aside from a slightly unfolded thoracic aorta",
+        "alignment": -0.2321
+      },
+      {
+        "rank": 11,
+        "concept_idx": 243311,
+        "concept": "cardiomediastinal silhouette is stable and notable for mediastinal clips and coronary artery stents",
+        "alignment": -0.2273
+      },
+      {
+        "rank": 12,
+        "concept_idx": 87268,
+        "concept": "unfolded thoracic aorta",
+        "alignment": -0.2261
+      },
+      {
+        "rank": 13,
+        "concept_idx": 248036,
+        "concept": "cardiomediastinal silhouette remains stably widened at the level of the carina",
+        "alignment": -0.2236
+      },
+      {
+        "rank": 14,
+        "concept_idx": 207741,
+        "concept": "cardiomediastinal silhouette is normal aside from aortic arch calcifications",
+        "alignment": -0.2197
+      },
+      {
+        "rank": 15,
+        "concept_idx": 349484,
+        "concept": "lungs are clear without pleural effusions",
+        "alignment": -0.2185
+      },
+      {
+        "rank": 16,
+        "concept_idx": 145294,
+        "concept": "cardiomediastinal silhouette is grossly unremarkable aside from an unfolded thoracic aorta",
+        "alignment": -0.218
+      },
+      {
+        "rank": 17,
+        "concept_idx": 228074,
+        "concept": "heart size, thoracic aorta and mediastinal structures remain unchanged and are within normal limits",
+        "alignment": -0.2174
+      },
+      {
+        "rank": 18,
+        "concept_idx": 21783,
+        "concept": "lungs are clear of focal consolidation or pleural effusions",
+        "alignment": -0.2167
+      },
+      {
+        "rank": 19,
+        "concept_idx": 38615,
+        "concept": "lungs are clear without consolidation, effusion, or vascular congestion",
+        "alignment": -0.2164
+      },
+      {
+        "rank": 20,
+        "concept_idx": 286330,
+        "concept": "the lungs are clear of focal consolidation, effusion, or vascular congestion",
+        "alignment": -0.2151
+      },
+      {
+        "rank": 21,
+        "concept_idx": 349440,
+        "concept": "cardiomediastinal and hilar contours are normal aside from aortic valve calcifications",
+        "alignment": -0.2147
+      },
+      {
+        "rank": 22,
+        "concept_idx": 31251,
+        "concept": "mediastinal contour is unchanged with mildly unfolded thoracic aorta",
+        "alignment": -0.2141
+      },
+      {
+        "rank": 23,
+        "concept_idx": 40404,
+        "concept": "cardiomediastinal silhouette below the level of the sternal notch is normal",
+        "alignment": -0.2125
+      },
+      {
+        "rank": 24,
+        "concept_idx": 349384,
+        "concept": "cardiac size and mediastinum profile unchanged",
+        "alignment": -0.212
+      },
+      {
+        "rank": 25,
+        "concept_idx": 276040,
+        "concept": "lungs are clear of focal consolidation, pleural effusions or pneumothoraces",
+        "alignment": -0.2118
+      }
+    ]
+  },
+  "Lung Lesion": {
+    "top_positive": [
+      {
+        "rank": 1,
+        "concept_idx": 71307,
+        "concept": "sternal fracture and pulmonary nodules are better assessed on subsequent ct of the torso",
+        "alignment": 0.28
+      },
+      {
+        "rank": 2,
+        "concept_idx": 249889,
+        "concept": "known pulmonary metastatic lesions are better assessed on recent ct chest",
+        "alignment": 0.2747
+      },
+      {
+        "rank": 3,
+        "concept_idx": 278124,
+        "concept": "known pulmonary metastases and mediastinal lymphadenopathy better assessed on the previous ct chest",
+        "alignment": 0.2701
+      },
+      {
+        "rank": 4,
+        "concept_idx": 315194,
+        "concept": "known pulmonary nodules and osseous metastases better assessed on prior ct",
+        "alignment": 0.2689
+      },
+      {
+        "rank": 5,
+        "concept_idx": 75958,
+        "concept": "known osseous metastases are better assessed on the previous ct",
+        "alignment": 0.2666
+      },
+      {
+        "rank": 6,
+        "concept_idx": 144628,
+        "concept": "known metastatic pulmonary lesions are better assessed on the recent ct chest with contrast",
+        "alignment": 0.265
+      },
+      {
+        "rank": 7,
+        "concept_idx": 66995,
+        "concept": "known sclerotic osseous prostate cancer metastases involve nearly all imaged osseous structures",
+        "alignment": 0.2644
+      },
+      {
+        "rank": 8,
+        "concept_idx": 60875,
+        "concept": "large spiculated mass with a central fiducial in the right upper lung",
+        "alignment": 0.2578
+      },
+      {
+        "rank": 9,
+        "concept_idx": 307732,
+        "concept": "known pulmonary nodules seen on prior chest ct are not well assessed",
+        "alignment": 0.2571
+      },
+      {
+        "rank": 10,
+        "concept_idx": 136876,
+        "concept": "known diffuse osseous metastatic disease better assessed on the previous ct",
+        "alignment": 0.2544
+      },
+      {
+        "rank": 11,
+        "concept_idx": 271376,
+        "concept": "osseous metastatic disease better assessed on ct",
+        "alignment": 0.2521
+      },
+      {
+        "rank": 12,
+        "concept_idx": 103517,
+        "concept": "known spiculated opacity with fiducial marker projects over the right hilum",
+        "alignment": 0.2515
+      },
+      {
+        "rank": 13,
+        "concept_idx": 37099,
+        "concept": "two nodular sites of prior cyberknife treatment with fiducial markers",
+        "alignment": 0.2502
+      },
+      {
+        "rank": 14,
+        "concept_idx": 74059,
+        "concept": "known pulmonary nodules/lesions better assessed on ct",
+        "alignment": 0.25
+      },
+      {
+        "rank": 15,
+        "concept_idx": 161196,
+        "concept": "known diffuse osseous metastases not well evaluated",
+        "alignment": 0.2476
+      },
+      {
+        "rank": 16,
+        "concept_idx": 239294,
+        "concept": "additional osseous metastatic lesions better assessed on recent ct chest",
+        "alignment": 0.2469
+      },
+      {
+        "rank": 17,
+        "concept_idx": 259111,
+        "concept": "granulomatous infection not malignancy, particularly fungal pathogens, such as coccidioidomycosis or cryptococcosis, alternatively mycobacterial infection, actinomycosis, or nocardia",
+        "alignment": 0.2453
+      },
+      {
+        "rank": 18,
+        "concept_idx": 139019,
+        "concept": "known pulmonary nodules not well assessed",
+        "alignment": 0.2449
+      },
+      {
+        "rank": 19,
+        "concept_idx": 99567,
+        "concept": "increased density in multiple ribs and several thoracic vertebral bodies compatible with known metastases",
+        "alignment": 0.2443
+      },
+      {
+        "rank": 20,
+        "concept_idx": 310301,
+        "concept": "known subcarinal mass and mediastinal lymphadenopathy better assessed on previous ct",
+        "alignment": 0.2441
+      },
+      {
+        "rank": 21,
+        "concept_idx": 117719,
+        "concept": "known osseous metastases seen on prior ct",
+        "alignment": 0.2441
+      },
+      {
+        "rank": 22,
+        "concept_idx": 247340,
+        "concept": "multiple scattered ill-defined nodular opacities compatible with known metastatic disease",
+        "alignment": 0.2437
+      },
+      {
+        "rank": 23,
+        "concept_idx": 31998,
+        "concept": "diffuse osseous metastatic lesions better assessed on prior ct",
+        "alignment": 0.2437
+      },
+      {
+        "rank": 24,
+        "concept_idx": 38268,
+        "concept": "oblong opacity projecting over the right upper lung compatible with calcified pleural plaque",
+        "alignment": 0.2429
+      },
+      {
+        "rank": 25,
+        "concept_idx": 52736,
+        "concept": "known diffuse osseous metastatic lesions",
+        "alignment": 0.2428
+      }
+    ],
+    "top_negative": [
+      {
+        "rank": 1,
+        "concept_idx": 140412,
+        "concept": "left lower lobe collapse secondary to right mainstem bronchus intubation",
+        "alignment": -0.3058
+      },
+      {
+        "rank": 2,
+        "concept_idx": 304664,
+        "concept": "chest remains open with packing material obscuring some tubes",
+        "alignment": -0.3005
+      },
+      {
+        "rank": 3,
+        "concept_idx": 90561,
+        "concept": "no change in consolidation following intubation",
+        "alignment": -0.2993
+      },
+      {
+        "rank": 4,
+        "concept_idx": 137121,
+        "concept": "endotracheal tube, feeding tube, left picc line all remain stable",
+        "alignment": -0.2992
+      },
+      {
+        "rank": 5,
+        "concept_idx": 245927,
+        "concept": "endotracheal tube, left upper extremity picc, and right pigtail pleural drainage catheter are in unchanged position",
+        "alignment": -0.2975
+      },
+      {
+        "rank": 6,
+        "concept_idx": 177485,
+        "concept": "endotracheal tube, feeding tube, and left-sided picc line are stable in position",
+        "alignment": -0.2928
+      },
+      {
+        "rank": 7,
+        "concept_idx": 57917,
+        "concept": "endotracheal tube, left-sided picc line, and feeding tube are unchanged position",
+        "alignment": -0.2908
+      },
+      {
+        "rank": 8,
+        "concept_idx": 233487,
+        "concept": "endotracheal tube, feeding tube and picc line are unchanged in position",
+        "alignment": -0.2866
+      },
+      {
+        "rank": 9,
+        "concept_idx": 29651,
+        "concept": "endotracheal tube, left picc line and nasogastric tube unchanged in position",
+        "alignment": -0.2856
+      },
+      {
+        "rank": 10,
+        "concept_idx": 33582,
+        "concept": "no substantial change in cardiac silhouette size or lung parenchyma appearance since intubation",
+        "alignment": -0.2844
+      },
+      {
+        "rank": 11,
+        "concept_idx": 67657,
+        "concept": "endotracheal tube, feeding tube and left subclavian picc line are unchanged in position",
+        "alignment": -0.284
+      },
+      {
+        "rank": 12,
+        "concept_idx": 311215,
+        "concept": "endotracheal tube, left picc line and nasogastric tube are in unchanged position",
+        "alignment": -0.2829
+      },
+      {
+        "rank": 13,
+        "concept_idx": 300561,
+        "concept": "endotracheal tube, feeding tube, and left-sided picc line are unchanged in position",
+        "alignment": -0.2826
+      },
+      {
+        "rank": 14,
+        "concept_idx": 217930,
+        "concept": "endotracheal tube, nasogastric tube, left apically directed chest tube and left subclavian central venous catheter are unchanged",
+        "alignment": -0.2818
+      },
+      {
+        "rank": 15,
+        "concept_idx": 309247,
+        "concept": "endotracheal tube, nasogastric tube, and left picc line in unchanged position",
+        "alignment": -0.2797
+      },
+      {
+        "rank": 16,
+        "concept_idx": 119835,
+        "concept": "no change in endotracheal tube, picc line, and ng tube positioning",
+        "alignment": -0.2795
+      },
+      {
+        "rank": 17,
+        "concept_idx": 22860,
+        "concept": "endotracheal tube, left pleural pigtail catheter, and right picc line visualized",
+        "alignment": -0.2792
+      },
+      {
+        "rank": 18,
+        "concept_idx": 185749,
+        "concept": "endotracheal tube, nasogastric tube and left picc are in stable position",
+        "alignment": -0.279
+      },
+      {
+        "rank": 19,
+        "concept_idx": 154640,
+        "concept": "endotracheal, left picc and nasogastric tubes are no longer seen",
+        "alignment": -0.277
+      },
+      {
+        "rank": 20,
+        "concept_idx": 352502,
+        "concept": "patient remains intubated with a left picc line and a nasogastric tube in situ",
+        "alignment": -0.2769
+      },
+      {
+        "rank": 21,
+        "concept_idx": 71467,
+        "concept": "no interval change in endotracheal tube, feeding tube, and left-sided central venous lines",
+        "alignment": -0.2762
+      },
+      {
+        "rank": 22,
+        "concept_idx": 359535,
+        "concept": "endotracheal tube, feeding tube, right-sided chest tube are all stable positioned",
+        "alignment": -0.2762
+      },
+      {
+        "rank": 23,
+        "concept_idx": 328240,
+        "concept": "endotracheal tube, feeding tube, left-sided subclavian catheter unchanged in position",
+        "alignment": -0.2753
+      },
+      {
+        "rank": 24,
+        "concept_idx": 38125,
+        "concept": "endotracheal tube, left subclavian picc catheter, and nasogastric tube are likely unchanged in position",
+        "alignment": -0.275
+      },
+      {
+        "rank": 25,
+        "concept_idx": 2397,
+        "concept": "et tube tip, right subclavian line and left chest tube as well as abdominal drains are in unchanged position",
+        "alignment": -0.2738
+      }
+    ]
+  },
+  "Edema": {
+    "top_positive": [
+      {
+        "rank": 1,
+        "concept_idx": 365228,
+        "concept": "etiology is likely severe pulmonary edema",
+        "alignment": 0.5581
+      },
+      {
+        "rank": 2,
+        "concept_idx": 340933,
+        "concept": "difficult to exclude underlying pulmonary edema",
+        "alignment": 0.5551
+      },
+      {
+        "rank": 3,
+        "concept_idx": 8983,
+        "concept": "difficult to exclude a component of congestion",
+        "alignment": 0.5517
+      },
+      {
+        "rank": 4,
+        "concept_idx": 76580,
+        "concept": "difficult to exclude mild pulmonary edema",
+        "alignment": 0.5496
+      },
+      {
+        "rank": 5,
+        "concept_idx": 163823,
+        "concept": "overall, there is likely a component of mild-to-moderate superimposed pulmonary edema",
+        "alignment": 0.5417
+      },
+      {
+        "rank": 6,
+        "concept_idx": 298079,
+        "concept": "difficult to exclude mild edema or pneumonia",
+        "alignment": 0.5405
+      },
+      {
+        "rank": 7,
+        "concept_idx": 244242,
+        "concept": "difficult to assess the degree of pulmonary edema",
+        "alignment": 0.5386
+      },
+      {
+        "rank": 8,
+        "concept_idx": 177138,
+        "concept": "overall findings are concerning for rapid progression of a currently moderate interstitial pulmonary edema",
+        "alignment": 0.5377
+      },
+      {
+        "rank": 9,
+        "concept_idx": 226397,
+        "concept": "pulmonary edema currently mild as compared to moderate to severe",
+        "alignment": 0.5373
+      },
+      {
+        "rank": 10,
+        "concept_idx": 220624,
+        "concept": "most likely etiology is pulmonary edema",
+        "alignment": 0.5272
+      },
+      {
+        "rank": 11,
+        "concept_idx": 190925,
+        "concept": "difficult to exclude underlying pulmonary vascular congestion",
+        "alignment": 0.5263
+      },
+      {
+        "rank": 12,
+        "concept_idx": 82738,
+        "concept": "mostly compatible with severe pulmonary edema",
+        "alignment": 0.524
+      },
+      {
+        "rank": 13,
+        "concept_idx": 293379,
+        "concept": "superimposed edema difficult to exclude",
+        "alignment": 0.5222
+      },
+      {
+        "rank": 14,
+        "concept_idx": 300225,
+        "concept": "changes likely to reflect a combination of pneumonia and pulmonary edema",
+        "alignment": 0.5189
+      },
+      {
+        "rank": 15,
+        "concept_idx": 6725,
+        "concept": "findings concerning for asymmetric pulmonary edema versus right lung pneumonia",
+        "alignment": 0.5165
+      },
+      {
+        "rank": 16,
+        "concept_idx": 141959,
+        "concept": "difficult to exclude a component of edema",
+        "alignment": 0.5145
+      },
+      {
+        "rank": 17,
+        "concept_idx": 199399,
+        "concept": "signs indicative of mild to moderate pulmonary edema",
+        "alignment": 0.5109
+      },
+      {
+        "rank": 18,
+        "concept_idx": 250912,
+        "concept": "right lung base opacity most likely related to pulmonary edema",
+        "alignment": 0.5108
+      },
+      {
+        "rank": 19,
+        "concept_idx": 7516,
+        "concept": "pulmonary edema without definite focal consolidation",
+        "alignment": 0.5093
+      },
+      {
+        "rank": 20,
+        "concept_idx": 52995,
+        "concept": "most concerning for severe pulmonary edema",
+        "alignment": 0.5088
+      },
+      {
+        "rank": 21,
+        "concept_idx": 109461,
+        "concept": "right greater than left perihilar opacities could be due to pulmonary edema versus aspiration, infectious process not excluded",
+        "alignment": 0.5084
+      },
+      {
+        "rank": 22,
+        "concept_idx": 356061,
+        "concept": "potentially moderate to severe pulmonary edema",
+        "alignment": 0.5073
+      },
+      {
+        "rank": 23,
+        "concept_idx": 286261,
+        "concept": "underlying pulmonary edema would be difficult to exclude",
+        "alignment": 0.5071
+      },
+      {
+        "rank": 24,
+        "concept_idx": 76086,
+        "concept": "overall appearance consistent with severe pulmonary edema",
+        "alignment": 0.5069
+      },
+      {
+        "rank": 25,
+        "concept_idx": 324101,
+        "concept": "difficult to exclude mild edema",
+        "alignment": 0.5056
+      }
+    ],
+    "top_negative": [
+      {
+        "rank": 1,
+        "concept_idx": 297145,
+        "concept": "prominent epicardial fat pad contributing to slight blunting of the left costophrenic angle",
+        "alignment": -0.3325
+      },
+      {
+        "rank": 2,
+        "concept_idx": 329695,
+        "concept": "heart size is normal with prominent epicardial fat pads",
+        "alignment": -0.3279
+      },
+      {
+        "rank": 3,
+        "concept_idx": 22967,
+        "concept": "atelectasis and minimal pleural fluid at the left base",
+        "alignment": -0.2995
+      },
+      {
+        "rank": 4,
+        "concept_idx": 290669,
+        "concept": "left lower lobe atelectasis and small effusion",
+        "alignment": -0.2986
+      },
+      {
+        "rank": 5,
+        "concept_idx": 96068,
+        "concept": "very small left effusion with left base atelectasis and/or consolidation",
+        "alignment": -0.2973
+      },
+      {
+        "rank": 6,
+        "concept_idx": 235681,
+        "concept": "heart size is normal with minimal tortuosity of the thoracic aorta",
+        "alignment": -0.2926
+      },
+      {
+        "rank": 7,
+        "concept_idx": 163656,
+        "concept": "likely epicardial fat pad at the left heart border",
+        "alignment": -0.2909
+      },
+      {
+        "rank": 8,
+        "concept_idx": 98967,
+        "concept": "stable, small, bilateral pleural effusions, left greater than right",
+        "alignment": -0.2894
+      },
+      {
+        "rank": 9,
+        "concept_idx": 63735,
+        "concept": "heart size is normal with mild tortuosity of thoracic aorta",
+        "alignment": -0.2874
+      },
+      {
+        "rank": 10,
+        "concept_idx": 37121,
+        "concept": "left lower lobe atelectasis with a small associated effusion",
+        "alignment": -0.2854
+      },
+      {
+        "rank": 11,
+        "concept_idx": 85160,
+        "concept": "left lower lobe atelectasis with a small associated pleural effusion",
+        "alignment": -0.2834
+      },
+      {
+        "rank": 12,
+        "concept_idx": 10067,
+        "concept": "small to moderate left pleural effusion with associated left basilar subsegmental atelectasis",
+        "alignment": -0.2819
+      },
+      {
+        "rank": 13,
+        "concept_idx": 253695,
+        "concept": "heart size is normal with mild tortuosity of the thoracic aorta",
+        "alignment": -0.2803
+      },
+      {
+        "rank": 14,
+        "concept_idx": 146831,
+        "concept": "small left pleural effusion with associated left lower lobe atelectasis",
+        "alignment": -0.2787
+      },
+      {
+        "rank": 15,
+        "concept_idx": 270447,
+        "concept": "small bilateral pleural effusions, greater on the left with subjacent atelectasis",
+        "alignment": -0.2786
+      },
+      {
+        "rank": 16,
+        "concept_idx": 98563,
+        "concept": "minimal atelectasis at the left base with a small left effusion",
+        "alignment": -0.2783
+      },
+      {
+        "rank": 17,
+        "concept_idx": 309009,
+        "concept": "heart size appears normal with mild tortuosity of the thoracic aorta",
+        "alignment": -0.2773
+      },
+      {
+        "rank": 18,
+        "concept_idx": 116447,
+        "concept": "left retrocardiac atelectasis and/or consolidation with adjacent small-to-moderate pleural effusion",
+        "alignment": -0.2772
+      },
+      {
+        "rank": 19,
+        "concept_idx": 174711,
+        "concept": "small left effusion with left base atelectasis",
+        "alignment": -0.2771
+      },
+      {
+        "rank": 20,
+        "concept_idx": 323271,
+        "concept": "small effusion and associated atelectasis/consolidation at the left base",
+        "alignment": -0.2763
+      },
+      {
+        "rank": 21,
+        "concept_idx": 113801,
+        "concept": "small left pleural effusion with associated left lower lobe atelectasis is mildly improved",
+        "alignment": -0.2761
+      },
+      {
+        "rank": 22,
+        "concept_idx": 302557,
+        "concept": "atelectasis and pleural fluid at the left base",
+        "alignment": -0.275
+      },
+      {
+        "rank": 23,
+        "concept_idx": 224616,
+        "concept": "left basilar atelectasis and pleural effusion resolved",
+        "alignment": -0.2741
+      },
+      {
+        "rank": 24,
+        "concept_idx": 103727,
+        "concept": "epicardial fat pad is noted",
+        "alignment": -0.2741
+      },
+      {
+        "rank": 25,
+        "concept_idx": 168568,
+        "concept": "small left pleural effusion and left basilar atelectasis",
+        "alignment": -0.2727
+      }
+    ]
+  },
+  "Consolidation": {
+    "top_positive": [
+      {
+        "rank": 1,
+        "concept_idx": 201219,
+        "concept": "more dense opacity in the region just above the major fissure",
+        "alignment": 0.3879
+      },
+      {
+        "rank": 2,
+        "concept_idx": 273274,
+        "concept": "known heterogeneous mass with areas of cavitations in the superior segment of the right lower lobe",
+        "alignment": 0.3641
+      },
+      {
+        "rank": 3,
+        "concept_idx": 246631,
+        "concept": "persistent opacification, particularly posteriorly, suggesting a pleural effusion of small to moderate size on the right, potentially with some loculation",
+        "alignment": 0.3624
+      },
+      {
+        "rank": 4,
+        "concept_idx": 95621,
+        "concept": "findings compatible with known right upper lobe mass with post-obstructive pneumonia",
+        "alignment": 0.3617
+      },
+      {
+        "rank": 5,
+        "concept_idx": 171182,
+        "concept": "superimposed acute infection or underlying mass lesion is also possible",
+        "alignment": 0.3617
+      },
+      {
+        "rank": 6,
+        "concept_idx": 329898,
+        "concept": "concerning for pneumonia though difficult to exclude a cavitary lesion",
+        "alignment": 0.3568
+      },
+      {
+        "rank": 7,
+        "concept_idx": 127342,
+        "concept": "known loculated fluid along the fissure and surrounding likely pneumonia has not substantially changed",
+        "alignment": 0.3523
+      },
+      {
+        "rank": 8,
+        "concept_idx": 360420,
+        "concept": "high in density material once again seen in the known gastric pull-through",
+        "alignment": 0.3513
+      },
+      {
+        "rank": 9,
+        "concept_idx": 320026,
+        "concept": "right lower lobe opacities are chronic, grossly unchanged, a combination of atelectasis/scarring and small effusion",
+        "alignment": 0.3473
+      },
+      {
+        "rank": 10,
+        "concept_idx": 302550,
+        "concept": "persistent more consolidative mass-like area in the left mid lung",
+        "alignment": 0.3431
+      },
+      {
+        "rank": 11,
+        "concept_idx": 23834,
+        "concept": "large persistent opacity projecting over the right mid lung could be fissural fluid",
+        "alignment": 0.3423
+      },
+      {
+        "rank": 12,
+        "concept_idx": 60133,
+        "concept": "underlying infection and/or mass possible",
+        "alignment": 0.3415
+      },
+      {
+        "rank": 13,
+        "concept_idx": 59633,
+        "concept": "underlying known lesion with superimposed atelectasis",
+        "alignment": 0.337
+      },
+      {
+        "rank": 14,
+        "concept_idx": 163438,
+        "concept": "slightly increased opacity and size of the mass in the right perihilar region",
+        "alignment": 0.3367
+      },
+      {
+        "rank": 15,
+        "concept_idx": 74153,
+        "concept": "the overall appearance of the lungs is unchanged with stable areas of parenchymal distortion and scarring in the right mid to lower lung and patchy opacity at the left base",
+        "alignment": 0.3364
+      },
+      {
+        "rank": 16,
+        "concept_idx": 168940,
+        "concept": "pleural base calcification as seen on prior ct accounts for opacity overlying the right mid to lower lung",
+        "alignment": 0.3346
+      },
+      {
+        "rank": 17,
+        "concept_idx": 38484,
+        "concept": "opacity projecting over the lingula likely reflects components of post-obstructive pneumonia as well as edema/hemorrhage from recent procedure",
+        "alignment": 0.3345
+      },
+      {
+        "rank": 18,
+        "concept_idx": 314737,
+        "concept": "persistent bibasilar patchy opacities with associated small effusions suggestive of compressive atelectasis",
+        "alignment": 0.3314
+      },
+      {
+        "rank": 19,
+        "concept_idx": 363480,
+        "concept": "patchy opacity bilaterally, possibly due to multifocal infection or pulmonary hemorrhage",
+        "alignment": 0.331
+      },
+      {
+        "rank": 20,
+        "concept_idx": 498,
+        "concept": "stable right basilar opacity compatible with known lung mass",
+        "alignment": 0.3305
+      },
+      {
+        "rank": 21,
+        "concept_idx": 173168,
+        "concept": "recommendation for cta to exclude chronic and recurrent pulmonary emboli",
+        "alignment": 0.3297
+      },
+      {
+        "rank": 22,
+        "concept_idx": 347753,
+        "concept": "persistent dense opacity in the right lung, most consistent with infection",
+        "alignment": 0.3281
+      },
+      {
+        "rank": 23,
+        "concept_idx": 134339,
+        "concept": "persistent right lower lobe opacity and small effusion, compatible with chronic post-radiation changes",
+        "alignment": 0.3278
+      },
+      {
+        "rank": 24,
+        "concept_idx": 79255,
+        "concept": "large opacity in the mid right chest due to fissural pleural fluid and consolidation due to atelectasis",
+        "alignment": 0.3272
+      },
+      {
+        "rank": 25,
+        "concept_idx": 317269,
+        "concept": "suspicious for superimposed consolidation and possible trace effusions",
+        "alignment": 0.327
+      }
+    ],
+    "top_negative": [
+      {
+        "rank": 1,
+        "concept_idx": 216744,
+        "concept": "cough and fever",
+        "alignment": -0.362
+      },
+      {
+        "rank": 2,
+        "concept_idx": 331033,
+        "concept": "no bone abnormalities demonstrated",
+        "alignment": -0.3619
+      },
+      {
+        "rank": 3,
+        "concept_idx": 357413,
+        "concept": "no bony abnormalities are seen",
+        "alignment": -0.35
+      },
+      {
+        "rank": 4,
+        "concept_idx": 154397,
+        "concept": "no bony abnormalities are identified",
+        "alignment": -0.3482
+      },
+      {
+        "rank": 5,
+        "concept_idx": 136192,
+        "concept": "no dense liver or spleen",
+        "alignment": -0.3481
+      },
+      {
+        "rank": 6,
+        "concept_idx": 331868,
+        "concept": "no abnormalities at the level of the ribcage",
+        "alignment": -0.345
+      },
+      {
+        "rank": 7,
+        "concept_idx": 78111,
+        "concept": "no focal abnormalities demonstrated",
+        "alignment": -0.3409
+      },
+      {
+        "rank": 8,
+        "concept_idx": 50373,
+        "concept": "no findings to suggest abnormality",
+        "alignment": -0.3392
+      },
+      {
+        "rank": 9,
+        "concept_idx": 43060,
+        "concept": "no structural bone abnormality",
+        "alignment": -0.3355
+      },
+      {
+        "rank": 10,
+        "concept_idx": 321978,
+        "concept": "no focal abnormalities of left lung",
+        "alignment": -0.3344
+      },
+      {
+        "rank": 11,
+        "concept_idx": 263248,
+        "concept": "splenic shadow absent",
+        "alignment": -0.3335
+      },
+      {
+        "rank": 12,
+        "concept_idx": 272281,
+        "concept": "no abnormalities at the level of the lung apices",
+        "alignment": -0.3321
+      },
+      {
+        "rank": 13,
+        "concept_idx": 137297,
+        "concept": "no displacement of the stomach or splenic flexure",
+        "alignment": -0.3312
+      },
+      {
+        "rank": 14,
+        "concept_idx": 266462,
+        "concept": "no evidence of vertebral body compression or gross skeletal abnormalities in the thoracic area",
+        "alignment": -0.3276
+      },
+      {
+        "rank": 15,
+        "concept_idx": 230751,
+        "concept": "no abnormalities of the chest wall or thoracic components",
+        "alignment": -0.3272
+      },
+      {
+        "rank": 16,
+        "concept_idx": 12417,
+        "concept": "no bony abnormality suspected",
+        "alignment": -0.3272
+      },
+      {
+        "rank": 17,
+        "concept_idx": 265249,
+        "concept": "no abnormalities of the chest wall",
+        "alignment": -0.3271
+      },
+      {
+        "rank": 18,
+        "concept_idx": 211874,
+        "concept": "no bony abnormality is identified",
+        "alignment": -0.3266
+      },
+      {
+        "rank": 19,
+        "concept_idx": 178810,
+        "concept": "splenic shadow is absent",
+        "alignment": -0.3256
+      },
+      {
+        "rank": 20,
+        "concept_idx": 250187,
+        "concept": "no abnormalities demonstrated in the limited portion of the lungs",
+        "alignment": -0.3242
+      },
+      {
+        "rank": 21,
+        "concept_idx": 202974,
+        "concept": "anterior cervical fusion device is partially imaged",
+        "alignment": -0.3239
+      },
+      {
+        "rank": 22,
+        "concept_idx": 346962,
+        "concept": "lungs are now fully expanded and clear",
+        "alignment": -0.3237
+      },
+      {
+        "rank": 23,
+        "concept_idx": 142329,
+        "concept": "no significant skeletal abnormalities",
+        "alignment": -0.3217
+      },
+      {
+        "rank": 24,
+        "concept_idx": 260292,
+        "concept": "no bony abnormality is seen",
+        "alignment": -0.3192
+      },
+      {
+        "rank": 25,
+        "concept_idx": 12947,
+        "concept": "no bone abnormalities",
+        "alignment": -0.3191
+      }
+    ]
+  },
+  "Pneumonia": {
+    "top_positive": [
+      {
+        "rank": 1,
+        "concept_idx": 185448,
+        "concept": "right perihilar infrahilar opacity",
+        "alignment": 0.3481
+      },
+      {
+        "rank": 2,
+        "concept_idx": 336738,
+        "concept": "right perihilar faint opacities",
+        "alignment": 0.3461
+      },
+      {
+        "rank": 3,
+        "concept_idx": 186043,
+        "concept": "large right hilar and infrahilar opacities",
+        "alignment": 0.344
+      },
+      {
+        "rank": 4,
+        "concept_idx": 84508,
+        "concept": "right perihilar streaky opacity",
+        "alignment": 0.3432
+      },
+      {
+        "rank": 5,
+        "concept_idx": 296292,
+        "concept": "milder right opacities",
+        "alignment": 0.3431
+      },
+      {
+        "rank": 6,
+        "concept_idx": 259562,
+        "concept": "right perihilar and infrahilar opacity",
+        "alignment": 0.3423
+      },
+      {
+        "rank": 7,
+        "concept_idx": 43278,
+        "concept": "mild right perihilar opacity",
+        "alignment": 0.3409
+      },
+      {
+        "rank": 8,
+        "concept_idx": 179444,
+        "concept": "right perihilar opacity and triangular right infrahilar opacity",
+        "alignment": 0.3387
+      },
+      {
+        "rank": 9,
+        "concept_idx": 235721,
+        "concept": "right perihilar, infrahilar opacity",
+        "alignment": 0.3382
+      },
+      {
+        "rank": 10,
+        "concept_idx": 351699,
+        "concept": "right hilum slightly displaced superiorly",
+        "alignment": 0.3367
+      },
+      {
+        "rank": 11,
+        "concept_idx": 123032,
+        "concept": "right perihilar opacity greater than left",
+        "alignment": 0.3364
+      },
+      {
+        "rank": 12,
+        "concept_idx": 271716,
+        "concept": "right lung is well inflated and largely clear except for patchy opacities in the right costophrenic angle",
+        "alignment": 0.3363
+      },
+      {
+        "rank": 13,
+        "concept_idx": 194936,
+        "concept": "faintly visible right mid lung opacity",
+        "alignment": 0.3362
+      },
+      {
+        "rank": 14,
+        "concept_idx": 253085,
+        "concept": "partially imaged right lung is clear",
+        "alignment": 0.3359
+      },
+      {
+        "rank": 15,
+        "concept_idx": 225516,
+        "concept": "paraspinal rounded opacity inferior to the right hilum",
+        "alignment": 0.3353
+      },
+      {
+        "rank": 16,
+        "concept_idx": 95383,
+        "concept": "faint right perihilar opacity",
+        "alignment": 0.335
+      },
+      {
+        "rank": 17,
+        "concept_idx": 123174,
+        "concept": "minimal right perihilar opacities",
+        "alignment": 0.3343
+      },
+      {
+        "rank": 18,
+        "concept_idx": 293879,
+        "concept": "hazy opacity in the right perihilar region",
+        "alignment": 0.3333
+      },
+      {
+        "rank": 19,
+        "concept_idx": 47124,
+        "concept": "mild right perihilar opacification",
+        "alignment": 0.3333
+      },
+      {
+        "rank": 20,
+        "concept_idx": 352894,
+        "concept": "streaky right perihilar opacities",
+        "alignment": 0.3327
+      },
+      {
+        "rank": 21,
+        "concept_idx": 294507,
+        "concept": "radioopaque foreign bodies project over the right mid lung",
+        "alignment": 0.3326
+      },
+      {
+        "rank": 22,
+        "concept_idx": 280684,
+        "concept": "right hilum and retrocardiac opacities",
+        "alignment": 0.3326
+      },
+      {
+        "rank": 23,
+        "concept_idx": 34861,
+        "concept": "patchy right perihilar and left infrahilar opacities",
+        "alignment": 0.3324
+      },
+      {
+        "rank": 24,
+        "concept_idx": 128122,
+        "concept": "right hilar hoc parahilar opacity",
+        "alignment": 0.3322
+      },
+      {
+        "rank": 25,
+        "concept_idx": 336395,
+        "concept": "right hilus displaced inferiorly",
+        "alignment": 0.3321
+      }
+    ],
+    "top_negative": [
+      {
+        "rank": 1,
+        "concept_idx": 65480,
+        "concept": "bilateral chest tubes, nasogastric tube, and right picc unchanged in position",
+        "alignment": -0.3556
+      },
+      {
+        "rank": 2,
+        "concept_idx": 245927,
+        "concept": "endotracheal tube, left upper extremity picc, and right pigtail pleural drainage catheter are in unchanged position",
+        "alignment": -0.3495
+      },
+      {
+        "rank": 3,
+        "concept_idx": 300561,
+        "concept": "endotracheal tube, feeding tube, and left-sided picc line are unchanged in position",
+        "alignment": -0.3469
+      },
+      {
+        "rank": 4,
+        "concept_idx": 177485,
+        "concept": "endotracheal tube, feeding tube, and left-sided picc line are stable in position",
+        "alignment": -0.3467
+      },
+      {
+        "rank": 5,
+        "concept_idx": 57917,
+        "concept": "endotracheal tube, left-sided picc line, and feeding tube are unchanged position",
+        "alignment": -0.3363
+      },
+      {
+        "rank": 6,
+        "concept_idx": 137121,
+        "concept": "endotracheal tube, feeding tube, left picc line all remain stable",
+        "alignment": -0.3363
+      },
+      {
+        "rank": 7,
+        "concept_idx": 284097,
+        "concept": "endotracheal tube, feeding tube, and left subclavian picc line are unchanged in position",
+        "alignment": -0.3252
+      },
+      {
+        "rank": 8,
+        "concept_idx": 335442,
+        "concept": "tracheostomy tube, left subclavian picc line, feeding tube and left chest tube remain unchanged in position",
+        "alignment": -0.3209
+      },
+      {
+        "rank": 9,
+        "concept_idx": 67657,
+        "concept": "endotracheal tube, feeding tube and left subclavian picc line are unchanged in position",
+        "alignment": -0.3156
+      },
+      {
+        "rank": 10,
+        "concept_idx": 233487,
+        "concept": "endotracheal tube, feeding tube and picc line are unchanged in position",
+        "alignment": -0.3141
+      },
+      {
+        "rank": 11,
+        "concept_idx": 112521,
+        "concept": "left chest tubes, a nasogastric tube and picc line remain in place",
+        "alignment": -0.3135
+      },
+      {
+        "rank": 12,
+        "concept_idx": 119195,
+        "concept": "right picc line, tracheostomy tube, left basilar chest tube remain in place",
+        "alignment": -0.3131
+      },
+      {
+        "rank": 13,
+        "concept_idx": 124305,
+        "concept": "left-sided chest tubes and right-sided picc line are stable in position",
+        "alignment": -0.3093
+      },
+      {
+        "rank": 14,
+        "concept_idx": 240236,
+        "concept": "endotracheal tube, feeding tube, and right-sided picc line are unchanged in position",
+        "alignment": -0.3005
+      },
+      {
+        "rank": 15,
+        "concept_idx": 110071,
+        "concept": "feeding tube and left picc line in unchanged position",
+        "alignment": -0.2998
+      },
+      {
+        "rank": 16,
+        "concept_idx": 357936,
+        "concept": "endotracheal tube, right-sided picc line, and feeding tube unchanged in position",
+        "alignment": -0.299
+      },
+      {
+        "rank": 17,
+        "concept_idx": 314534,
+        "concept": "3 left-sided chest tubes and the right picc line in unchanged position",
+        "alignment": -0.2989
+      },
+      {
+        "rank": 18,
+        "concept_idx": 321096,
+        "concept": "feeding tube and left-sided picc line are unchanged in position",
+        "alignment": -0.298
+      },
+      {
+        "rank": 19,
+        "concept_idx": 275283,
+        "concept": "endotracheal tube, feeding tube, and right picc are unchanged in position",
+        "alignment": -0.2956
+      },
+      {
+        "rank": 20,
+        "concept_idx": 19670,
+        "concept": "left and right chest tube and left picc line in unchanged position",
+        "alignment": -0.2955
+      },
+      {
+        "rank": 21,
+        "concept_idx": 34302,
+        "concept": "two left-sided chest tubes and a left subclavian picc line remain in place",
+        "alignment": -0.2922
+      },
+      {
+        "rank": 22,
+        "concept_idx": 41026,
+        "concept": "endotracheal tube, ng tube, right upper extremity picc, and left axillary catheter are not changed in position",
+        "alignment": -0.2865
+      },
+      {
+        "rank": 23,
+        "concept_idx": 309662,
+        "concept": "endotracheal tube, nasogastric tube, and left picc line unchanged",
+        "alignment": -0.2844
+      },
+      {
+        "rank": 24,
+        "concept_idx": 251307,
+        "concept": "left-sided chest tube and right-sided picc line unchanged in position",
+        "alignment": -0.2824
+      },
+      {
+        "rank": 25,
+        "concept_idx": 202090,
+        "concept": "left basilar pigtail catheter and right picc line remain unchanged in position",
+        "alignment": -0.2816
+      }
+    ]
+  },
+  "Atelectasis": {
+    "top_positive": [
+      {
+        "rank": 1,
+        "concept_idx": 22126,
+        "concept": "subsequent areas of atelectasis at the right and left lung bases",
+        "alignment": 0.3005
+      },
+      {
+        "rank": 2,
+        "concept_idx": 259891,
+        "concept": "right basilar and left mid lung minor linear atelectasis",
+        "alignment": 0.2949
+      },
+      {
+        "rank": 3,
+        "concept_idx": 54328,
+        "concept": "known and unchanged plate-like atelectasis at the left lung base",
+        "alignment": 0.2947
+      },
+      {
+        "rank": 4,
+        "concept_idx": 267362,
+        "concept": "plate-like atelectasis along the minor fissure on the right",
+        "alignment": 0.2901
+      },
+      {
+        "rank": 5,
+        "concept_idx": 265935,
+        "concept": "scarring and atelectasis in the right mid zone on the left base",
+        "alignment": 0.288
+      },
+      {
+        "rank": 6,
+        "concept_idx": 84466,
+        "concept": "atelectasis related to the previously identified endobronchial lesion",
+        "alignment": 0.2879
+      },
+      {
+        "rank": 7,
+        "concept_idx": 239098,
+        "concept": "concerning for atelectasis and likely supervening infection",
+        "alignment": 0.2876
+      },
+      {
+        "rank": 8,
+        "concept_idx": 37307,
+        "concept": "plate-like atelectasis along the minor fissure",
+        "alignment": 0.2872
+      },
+      {
+        "rank": 9,
+        "concept_idx": 135664,
+        "concept": "known atelectasis bilaterally at the lung bases",
+        "alignment": 0.2868
+      },
+      {
+        "rank": 10,
+        "concept_idx": 166804,
+        "concept": "mild interval worsening of right basilar atelectasis with interval development of platelike atelectasis",
+        "alignment": 0.2857
+      },
+      {
+        "rank": 11,
+        "concept_idx": 242733,
+        "concept": "subsequent areas of atelectasis at the left lung bases",
+        "alignment": 0.2857
+      },
+      {
+        "rank": 12,
+        "concept_idx": 15782,
+        "concept": "interval development of multiple areas of aspiration and atelectasis",
+        "alignment": 0.2845
+      },
+      {
+        "rank": 13,
+        "concept_idx": 140968,
+        "concept": "subsequent areas of atelectasis at the lung bases",
+        "alignment": 0.2841
+      },
+      {
+        "rank": 14,
+        "concept_idx": 125665,
+        "concept": "atelectasis/scarring and underlying aspiration not excluded",
+        "alignment": 0.284
+      },
+      {
+        "rank": 15,
+        "concept_idx": 10975,
+        "concept": "atelectasis with associated displacement of the major fissure",
+        "alignment": 0.2837
+      },
+      {
+        "rank": 16,
+        "concept_idx": 71269,
+        "concept": "multiple areas of atelectasis in the left lung",
+        "alignment": 0.2835
+      },
+      {
+        "rank": 17,
+        "concept_idx": 67007,
+        "concept": "re-expansion of linear atelectasis in the right lung base",
+        "alignment": 0.2834
+      },
+      {
+        "rank": 18,
+        "concept_idx": 92776,
+        "concept": "multiple areas of atelectasis",
+        "alignment": 0.2832
+      },
+      {
+        "rank": 19,
+        "concept_idx": 198310,
+        "concept": "plate-like atelectasis at the right mid lung zone",
+        "alignment": 0.283
+      },
+      {
+        "rank": 20,
+        "concept_idx": 159657,
+        "concept": "multiple areas of platelike atelectasis in the right lower and left lower lung, increased in comparison to prior study",
+        "alignment": 0.2826
+      },
+      {
+        "rank": 21,
+        "concept_idx": 331747,
+        "concept": "plate-like atelectasis at the left and right lung bases",
+        "alignment": 0.2825
+      },
+      {
+        "rank": 22,
+        "concept_idx": 324065,
+        "concept": "persistent bandlike atelectasis in the right lower lung zone",
+        "alignment": 0.2823
+      },
+      {
+        "rank": 23,
+        "concept_idx": 317919,
+        "concept": "atelectasis at the right and left lung bases",
+        "alignment": 0.2818
+      },
+      {
+        "rank": 24,
+        "concept_idx": 317173,
+        "concept": "bibasilar atelectasis larger on the right side",
+        "alignment": 0.2813
+      },
+      {
+        "rank": 25,
+        "concept_idx": 197194,
+        "concept": "persistent areas of platelike atelectasis in the left lung",
+        "alignment": 0.2811
+      }
+    ],
+    "top_negative": [
+      {
+        "rank": 1,
+        "concept_idx": 58612,
+        "concept": "tracheostomy tube, feeding tubes, aicd, bilateral central venous catheters are unchanged",
+        "alignment": -0.3033
+      },
+      {
+        "rank": 2,
+        "concept_idx": 258932,
+        "concept": "stable positioning of atrioventricular icd leads",
+        "alignment": -0.2985
+      },
+      {
+        "rank": 3,
+        "concept_idx": 81280,
+        "concept": "lvad and aicd devices are unchanged",
+        "alignment": -0.291
+      },
+      {
+        "rank": 4,
+        "concept_idx": 342130,
+        "concept": "left ventricular assist device, icd with biventricular pacing lead, and right picc are unchanged in position",
+        "alignment": -0.2808
+      },
+      {
+        "rank": 5,
+        "concept_idx": 347804,
+        "concept": "left pectoral aicd and left ventricular assist device unchanged in position",
+        "alignment": -0.278
+      },
+      {
+        "rank": 6,
+        "concept_idx": 194431,
+        "concept": "midline defibrillator, lvad, tracheostomy tube, in standard placements unchanged",
+        "alignment": -0.2761
+      },
+      {
+        "rank": 7,
+        "concept_idx": 253032,
+        "concept": "stable positioning of dual-chamber pacemaker",
+        "alignment": -0.273
+      },
+      {
+        "rank": 8,
+        "concept_idx": 346304,
+        "concept": "normal positioning of left-sided pacemaker and leads",
+        "alignment": -0.2695
+      },
+      {
+        "rank": 9,
+        "concept_idx": 149627,
+        "concept": "single lead left pectoral icd and left ventricular assist device in situ",
+        "alignment": -0.269
+      },
+      {
+        "rank": 10,
+        "concept_idx": 273952,
+        "concept": "biventricular left chest wall aicd and left ventricular assist device are present",
+        "alignment": -0.2642
+      },
+      {
+        "rank": 11,
+        "concept_idx": 121673,
+        "concept": "stable positioning of left-sided pacer and three leads",
+        "alignment": -0.263
+      },
+      {
+        "rank": 12,
+        "concept_idx": 180447,
+        "concept": "aicd and lvad noted",
+        "alignment": -0.2556
+      },
+      {
+        "rank": 13,
+        "concept_idx": 261656,
+        "concept": "stable positioning of the swan-ganz catheter",
+        "alignment": -0.2533
+      },
+      {
+        "rank": 14,
+        "concept_idx": 256425,
+        "concept": "stable positioning of the left pacemaker with leads terminating in the right atrium and right ventricle",
+        "alignment": -0.2513
+      },
+      {
+        "rank": 15,
+        "concept_idx": 302300,
+        "concept": "left pectoral dual-channel aicd device",
+        "alignment": -0.2512
+      },
+      {
+        "rank": 16,
+        "concept_idx": 42980,
+        "concept": "pacer and aicd devices seen",
+        "alignment": -0.251
+      },
+      {
+        "rank": 17,
+        "concept_idx": 126022,
+        "concept": "left pectoral pacer/aicd with leads terminating in the right atrium, right ventricle, and coronary sinus",
+        "alignment": -0.2509
+      },
+      {
+        "rank": 18,
+        "concept_idx": 99642,
+        "concept": "no migration of left ventricular assist device or atrio-biventricular pacer defibrillator system",
+        "alignment": -0.2497
+      },
+      {
+        "rank": 19,
+        "concept_idx": 203862,
+        "concept": "standard unchanged position of pacemaker/aicd generator and leads",
+        "alignment": -0.2496
+      },
+      {
+        "rank": 20,
+        "concept_idx": 330583,
+        "concept": "normal position of left pectoral pacemaker",
+        "alignment": -0.2478
+      },
+      {
+        "rank": 21,
+        "concept_idx": 310144,
+        "concept": "defibrillator and lvad in similar positioning",
+        "alignment": -0.2461
+      },
+      {
+        "rank": 22,
+        "concept_idx": 313972,
+        "concept": "a left pectoral aicd partially obscures the left midlung",
+        "alignment": -0.2457
+      },
+      {
+        "rank": 23,
+        "concept_idx": 119464,
+        "concept": "left pectoral cardiac pacer/aicd with leads terminating in the right atrium and right ventricle",
+        "alignment": -0.2445
+      },
+      {
+        "rank": 24,
+        "concept_idx": 220766,
+        "concept": "transvenous right atrial biventricular pacer defibrillator leads and the lvad device are unchanged in their respective positions",
+        "alignment": -0.2438
+      },
+      {
+        "rank": 25,
+        "concept_idx": 281513,
+        "concept": "left pectoral pacer/aicd with leads terminating in the right atrium and right ventricle",
+        "alignment": -0.2436
+      }
+    ]
+  },
+  "Pneumothorax": {
+    "top_positive": [
+      {
+        "rank": 1,
+        "concept_idx": 212453,
+        "concept": "layering right pleural effusion with associated right basilar airspace opacity",
+        "alignment": 0.2933
+      },
+      {
+        "rank": 2,
+        "concept_idx": 312897,
+        "concept": "gradual progression of right lower lobe consolidation",
+        "alignment": 0.2928
+      },
+      {
+        "rank": 3,
+        "concept_idx": 240075,
+        "concept": "gradual progression of the right lower lobe consolidation",
+        "alignment": 0.2919
+      },
+      {
+        "rank": 4,
+        "concept_idx": 66651,
+        "concept": "hazy opacification at the right base consistent with layering pleural effusion",
+        "alignment": 0.2861
+      },
+      {
+        "rank": 5,
+        "concept_idx": 134883,
+        "concept": "hazy opacity consistent with right lower lobe collapse and/or consolidation and possible effusion",
+        "alignment": 0.284
+      },
+      {
+        "rank": 6,
+        "concept_idx": 59202,
+        "concept": "hazy density in the right mid can lower zones, consistent with pleural effusion, underlying collapse and/or consolidation",
+        "alignment": 0.2839
+      },
+      {
+        "rank": 7,
+        "concept_idx": 133801,
+        "concept": "compressive right base consolidation",
+        "alignment": 0.2801
+      },
+      {
+        "rank": 8,
+        "concept_idx": 50119,
+        "concept": "layering right effusion with associated airspace opacity at the right base",
+        "alignment": 0.2797
+      },
+      {
+        "rank": 9,
+        "concept_idx": 363591,
+        "concept": "layering right effusion with associated airspace opacity at both lung bases",
+        "alignment": 0.2792
+      },
+      {
+        "rank": 10,
+        "concept_idx": 142343,
+        "concept": "layering component of fluid at the right base consistent with a hydropneumothorax",
+        "alignment": 0.2751
+      },
+      {
+        "rank": 11,
+        "concept_idx": 210358,
+        "concept": "opacification at the right base consistent with layering pleural effusion and volume loss in the right lower lobe",
+        "alignment": 0.2725
+      },
+      {
+        "rank": 12,
+        "concept_idx": 31792,
+        "concept": "hazy opacification in the lower zones on the right, consistent with pleural effusion and compressive atelectasis",
+        "alignment": 0.2706
+      },
+      {
+        "rank": 13,
+        "concept_idx": 18532,
+        "concept": "layering moderate-sized right pleural effusion",
+        "alignment": 0.2705
+      },
+      {
+        "rank": 14,
+        "concept_idx": 319726,
+        "concept": "extensive consolidation at the right lung base",
+        "alignment": 0.2692
+      },
+      {
+        "rank": 15,
+        "concept_idx": 148464,
+        "concept": "right mid lower lobe consolidation with pleural effusion",
+        "alignment": 0.2681
+      },
+      {
+        "rank": 16,
+        "concept_idx": 148998,
+        "concept": "hazy opacity at the right lung base, possibly due to layering effusion with atelectasis or consolidation",
+        "alignment": 0.268
+      },
+      {
+        "rank": 17,
+        "concept_idx": 365581,
+        "concept": "extensive right lower lobe consolidation",
+        "alignment": 0.2667
+      },
+      {
+        "rank": 18,
+        "concept_idx": 102480,
+        "concept": "right picc and right pleural catheter noted",
+        "alignment": 0.2664
+      },
+      {
+        "rank": 19,
+        "concept_idx": 222985,
+        "concept": "tracheostomy tube and right picc are noted",
+        "alignment": 0.2661
+      },
+      {
+        "rank": 20,
+        "concept_idx": 345256,
+        "concept": "layering right-sided pleural effusion",
+        "alignment": 0.2654
+      },
+      {
+        "rank": 21,
+        "concept_idx": 261483,
+        "concept": "indistinct right base consolidation with associated small effusion",
+        "alignment": 0.265
+      },
+      {
+        "rank": 22,
+        "concept_idx": 159867,
+        "concept": "moderate sized layering right pleural effusion",
+        "alignment": 0.265
+      },
+      {
+        "rank": 23,
+        "concept_idx": 356631,
+        "concept": "layering right effusion with associated patchy airspace opacity",
+        "alignment": 0.2644
+      },
+      {
+        "rank": 24,
+        "concept_idx": 319781,
+        "concept": "layering bilateral pleural effusion, right worse than left",
+        "alignment": 0.2638
+      },
+      {
+        "rank": 25,
+        "concept_idx": 347724,
+        "concept": "basilar opacification on the right consistent with layering effusion and compressive atelectasis",
+        "alignment": 0.2636
+      }
+    ],
+    "top_negative": [
+      {
+        "rank": 1,
+        "concept_idx": 86045,
+        "concept": "exaggerated caliber of the post-operative mediastinal silhouette",
+        "alignment": -0.3303
+      },
+      {
+        "rank": 2,
+        "concept_idx": 227179,
+        "concept": "no appreciable loss of volume or increase in the postoperative caliber of the cardiomediastinal silhouette",
+        "alignment": -0.3289
+      },
+      {
+        "rank": 3,
+        "concept_idx": 232611,
+        "concept": "standard postoperative appearance of the cardiomediastinal silhouette",
+        "alignment": -0.3196
+      },
+      {
+        "rank": 4,
+        "concept_idx": 67619,
+        "concept": "widening of the postoperative upper cardiomediastinal silhouette is stable since at least ___",
+        "alignment": -0.3178
+      },
+      {
+        "rank": 5,
+        "concept_idx": 129344,
+        "concept": "stable moderate postoperative widening cardiomediastinal silhouette",
+        "alignment": -0.317
+      },
+      {
+        "rank": 6,
+        "concept_idx": 163242,
+        "concept": "postoperative caliber of the cardiomediastinal silhouette has improved since ___",
+        "alignment": -0.3125
+      },
+      {
+        "rank": 7,
+        "concept_idx": 219982,
+        "concept": "postoperative cardiomediastinal silhouette substantially larger than the preoperative appearance",
+        "alignment": -0.312
+      },
+      {
+        "rank": 8,
+        "concept_idx": 119172,
+        "concept": "postoperative mediastinum, hila, and cardiac silhouette are unchanged",
+        "alignment": -0.3106
+      },
+      {
+        "rank": 9,
+        "concept_idx": 152447,
+        "concept": "heart is normal size, partially obscured by postoperative changes in the adjacent upper lobe and pleura",
+        "alignment": -0.3098
+      },
+      {
+        "rank": 10,
+        "concept_idx": 83485,
+        "concept": "moderate enlargement of the postoperative cardiomediastinal silhouette is unchanged",
+        "alignment": -0.3085
+      },
+      {
+        "rank": 11,
+        "concept_idx": 209446,
+        "concept": "postoperative cardiomediastinal silhouette is minimally larger",
+        "alignment": -0.3074
+      },
+      {
+        "rank": 12,
+        "concept_idx": 51234,
+        "concept": "postoperative bronchial dehiscence should be considered",
+        "alignment": -0.3072
+      },
+      {
+        "rank": 13,
+        "concept_idx": 367776,
+        "concept": "previous marked postoperative widening of the cardiomediastinal silhouette has improved",
+        "alignment": -0.3071
+      },
+      {
+        "rank": 14,
+        "concept_idx": 234148,
+        "concept": "postoperative mediastinum, hila, and mild cardiomegaly are unchanged",
+        "alignment": -0.3044
+      },
+      {
+        "rank": 15,
+        "concept_idx": 247547,
+        "concept": "previous postoperative widening of the cardiomediastinal silhouette has improved",
+        "alignment": -0.3043
+      },
+      {
+        "rank": 16,
+        "concept_idx": 181325,
+        "concept": "expected caliber postoperative cardiomediastinal silhouette",
+        "alignment": -0.3037
+      },
+      {
+        "rank": 17,
+        "concept_idx": 17915,
+        "concept": "stable moderate postoperative enlargement of the cardiomediastinal silhouette",
+        "alignment": -0.3037
+      },
+      {
+        "rank": 18,
+        "concept_idx": 281187,
+        "concept": "stable post-operative changes including an enlarged cardiomediastinal silhouette",
+        "alignment": -0.3035
+      },
+      {
+        "rank": 19,
+        "concept_idx": 82609,
+        "concept": "postoperative mediastinum, hila, cardiomegaly are stable",
+        "alignment": -0.3029
+      },
+      {
+        "rank": 20,
+        "concept_idx": 188447,
+        "concept": "continues atelectasis of the left upper lobe",
+        "alignment": -0.3023
+      },
+      {
+        "rank": 21,
+        "concept_idx": 36670,
+        "concept": "stable postoperative widening of the cardiomediastinal contours",
+        "alignment": -0.3015
+      },
+      {
+        "rank": 22,
+        "concept_idx": 326370,
+        "concept": "postoperative appearance of the heart and mediastinum are unchanged",
+        "alignment": -0.3014
+      },
+      {
+        "rank": 23,
+        "concept_idx": 103554,
+        "concept": "lung volumes are lower exaggerating mediastinal vascular caliber",
+        "alignment": -0.3014
+      },
+      {
+        "rank": 24,
+        "concept_idx": 87295,
+        "concept": "heart size is appreciably bigger today than it was on ___",
+        "alignment": -0.3011
+      },
+      {
+        "rank": 25,
+        "concept_idx": 324564,
+        "concept": "stable and normal postoperative widening of the cardiomediastinal silhouette",
+        "alignment": -0.3007
+      }
+    ]
+  },
+  "Pleural Effusion": {
+    "top_positive": [
+      {
+        "rank": 1,
+        "concept_idx": 344215,
+        "concept": "consistent with pleural fluid and compressive atelectasis",
+        "alignment": 0.454
+      },
+      {
+        "rank": 2,
+        "concept_idx": 235517,
+        "concept": "consistent with pleural effusion and compressive atelectasis",
+        "alignment": 0.448
+      },
+      {
+        "rank": 3,
+        "concept_idx": 289933,
+        "concept": "moderate right and tiny left pleural effusion",
+        "alignment": 0.4432
+      },
+      {
+        "rank": 4,
+        "concept_idx": 150157,
+        "concept": "consistent with pleural fluid and associated compressive atelectasis",
+        "alignment": 0.4422
+      },
+      {
+        "rank": 5,
+        "concept_idx": 96435,
+        "concept": "consistent with pleural effusion and compressive atelectasis at the bases",
+        "alignment": 0.4414
+      },
+      {
+        "rank": 6,
+        "concept_idx": 229689,
+        "concept": "small bilateral pleural effusion right greater than left",
+        "alignment": 0.4413
+      },
+      {
+        "rank": 7,
+        "concept_idx": 316008,
+        "concept": "difficult to exclude small right pleural effusion",
+        "alignment": 0.4409
+      },
+      {
+        "rank": 8,
+        "concept_idx": 356013,
+        "concept": "small bilateral pleural effusion, greater on the right",
+        "alignment": 0.4387
+      },
+      {
+        "rank": 9,
+        "concept_idx": 298803,
+        "concept": "extensive right and small left pleural effusion",
+        "alignment": 0.4382
+      },
+      {
+        "rank": 10,
+        "concept_idx": 128994,
+        "concept": "minimal left and severe right pleural effusion",
+        "alignment": 0.4372
+      },
+      {
+        "rank": 11,
+        "concept_idx": 208903,
+        "concept": "small left and moderate right pleural effusion",
+        "alignment": 0.4369
+      },
+      {
+        "rank": 12,
+        "concept_idx": 354636,
+        "concept": "small to moderate sized right pleural effusion",
+        "alignment": 0.4341
+      },
+      {
+        "rank": 13,
+        "concept_idx": 347770,
+        "concept": "left and possibly smaller right pleural effusion",
+        "alignment": 0.4339
+      },
+      {
+        "rank": 14,
+        "concept_idx": 3583,
+        "concept": "small bilateral pleural effusion, right greater than left",
+        "alignment": 0.4338
+      },
+      {
+        "rank": 15,
+        "concept_idx": 46849,
+        "concept": "left and most likely a small right pleural effusion",
+        "alignment": 0.4337
+      },
+      {
+        "rank": 16,
+        "concept_idx": 41236,
+        "concept": "minimal left and moderate right pleural effusion",
+        "alignment": 0.4333
+      },
+      {
+        "rank": 17,
+        "concept_idx": 277982,
+        "concept": "moderate right and small left pleural effusion",
+        "alignment": 0.4328
+      },
+      {
+        "rank": 18,
+        "concept_idx": 235832,
+        "concept": "bilateral pleural effusion, right greater than left",
+        "alignment": 0.4309
+      },
+      {
+        "rank": 19,
+        "concept_idx": 191139,
+        "concept": "persistent associated small right pleural effusion",
+        "alignment": 0.4309
+      },
+      {
+        "rank": 20,
+        "concept_idx": 29963,
+        "concept": "small right pleural effusion is again noted",
+        "alignment": 0.4289
+      },
+      {
+        "rank": 21,
+        "concept_idx": 203716,
+        "concept": "the right pleural effusion appears somewhat smaller",
+        "alignment": 0.428
+      },
+      {
+        "rank": 22,
+        "concept_idx": 109403,
+        "concept": "difficult to exclude right small pleural effusion",
+        "alignment": 0.4275
+      },
+      {
+        "rank": 23,
+        "concept_idx": 299301,
+        "concept": "bilateral pleural effusion is noted, small",
+        "alignment": 0.4271
+      },
+      {
+        "rank": 24,
+        "concept_idx": 244198,
+        "concept": "pleural effusion blunts the right lateral pleural sinus",
+        "alignment": 0.427
+      },
+      {
+        "rank": 25,
+        "concept_idx": 111135,
+        "concept": "small bilateral pleural effusion right greater than left persists",
+        "alignment": 0.4266
+      }
+    ],
+    "top_negative": [
+      {
+        "rank": 1,
+        "concept_idx": 356567,
+        "concept": "previously seen chest and mediastinal tubes as well as right-sided central venous catheter, et and enteric tubes are no longer visualized",
+        "alignment": -0.414
+      },
+      {
+        "rank": 2,
+        "concept_idx": 346712,
+        "concept": "et tube, right ij line, and gastric tube in appropriate position",
+        "alignment": -0.4047
+      },
+      {
+        "rank": 3,
+        "concept_idx": 192572,
+        "concept": "et tube, right internal jugular catheter, and an upper enteric drainage tube all ended in standard placements",
+        "alignment": -0.3929
+      },
+      {
+        "rank": 4,
+        "concept_idx": 317785,
+        "concept": "enteric tube, right ij central line, and et tube in satisfactory position",
+        "alignment": -0.3916
+      },
+      {
+        "rank": 5,
+        "concept_idx": 336402,
+        "concept": "et tube, upper enteric drainage tube, and right internal jugular line in standard placements",
+        "alignment": -0.39
+      },
+      {
+        "rank": 6,
+        "concept_idx": 248312,
+        "concept": "indwelling, et tube, right internal jugular line and esophageal drainage tube are in standard placements",
+        "alignment": -0.3878
+      },
+      {
+        "rank": 7,
+        "concept_idx": 194585,
+        "concept": "et tube, right ij line, and ng tube are unchanged",
+        "alignment": -0.3877
+      },
+      {
+        "rank": 8,
+        "concept_idx": 106786,
+        "concept": "et tube, right internal jugular line and upper enteric tube are in standard placements",
+        "alignment": -0.3859
+      },
+      {
+        "rank": 9,
+        "concept_idx": 364704,
+        "concept": "et tube and right supraclavicular central venous line and an upper elementary drain are in standard placements",
+        "alignment": -0.3858
+      },
+      {
+        "rank": 10,
+        "concept_idx": 336544,
+        "concept": "et tube, right internal jugular line, and an upper enteric drainage tube are all in standard positions",
+        "alignment": -0.3851
+      },
+      {
+        "rank": 11,
+        "concept_idx": 21725,
+        "concept": "et tube, right internal jugular line, and upper elementary drainage tube are in standard placements",
+        "alignment": -0.3841
+      },
+      {
+        "rank": 12,
+        "concept_idx": 61017,
+        "concept": "et tube and right internal jugular line and an upper enteric trained imaged tube are in standard placements",
+        "alignment": -0.3821
+      },
+      {
+        "rank": 13,
+        "concept_idx": 301894,
+        "concept": "et tube, right ij line, and ng tube unchanged",
+        "alignment": -0.3814
+      },
+      {
+        "rank": 14,
+        "concept_idx": 30925,
+        "concept": "et tube and upper enteric drainage tube and right jugular central venous line in standard placements",
+        "alignment": -0.3812
+      },
+      {
+        "rank": 15,
+        "concept_idx": 57782,
+        "concept": "et tube, upper enteric drainage tube, and right internal jugular catheter in standard placements",
+        "alignment": -0.381
+      },
+      {
+        "rank": 16,
+        "concept_idx": 355718,
+        "concept": "et tube, right internal jugular line, and upper enteric drainage tube are all in standard positions",
+        "alignment": -0.3804
+      },
+      {
+        "rank": 17,
+        "concept_idx": 364954,
+        "concept": "endotracheal tube, enteric tube, and right ij central line are unchanged in position",
+        "alignment": -0.3799
+      },
+      {
+        "rank": 18,
+        "concept_idx": 78400,
+        "concept": "et tube, right internal jugular line, in standard placements",
+        "alignment": -0.3797
+      },
+      {
+        "rank": 19,
+        "concept_idx": 356167,
+        "concept": "et tube, right internal jugular line, and upper enteric drainage tube in standard placements",
+        "alignment": -0.3793
+      },
+      {
+        "rank": 20,
+        "concept_idx": 50621,
+        "concept": "et tube, right internal jugular line, and upper enteric drainage tubes in standard placements",
+        "alignment": -0.3793
+      },
+      {
+        "rank": 21,
+        "concept_idx": 221560,
+        "concept": "et tube, and right internal jugular line are in standard placements",
+        "alignment": -0.379
+      },
+      {
+        "rank": 22,
+        "concept_idx": 199214,
+        "concept": "et tube, right internal jugular line, and upper enteric drainage tube in standard positions",
+        "alignment": -0.3785
+      },
+      {
+        "rank": 23,
+        "concept_idx": 14484,
+        "concept": "et tube and right ij central venous line are in appropriate position",
+        "alignment": -0.3773
+      },
+      {
+        "rank": 24,
+        "concept_idx": 280780,
+        "concept": "et tube, right internal jugular line, and upper enteric drainage tube are all in standard placements",
+        "alignment": -0.3773
+      },
+      {
+        "rank": 25,
+        "concept_idx": 255038,
+        "concept": "et tube and a right internal jugular line are in standard placements",
+        "alignment": -0.3773
+      }
+    ]
+  },
+  "Pleural Other": {
+    "top_positive": [
+      {
+        "rank": 1,
+        "concept_idx": 287813,
+        "concept": "extensive upper subcutaneous emphysema remains unchanged",
+        "alignment": 0.3136
+      },
+      {
+        "rank": 2,
+        "concept_idx": 343300,
+        "concept": "mediastinal clips and left subcutaneous emphysema are unchanged",
+        "alignment": 0.3127
+      },
+      {
+        "rank": 3,
+        "concept_idx": 283830,
+        "concept": "unchanged extensive subcutaneous emphysema in the soft tissues of the neck, left shoulder and left flank",
+        "alignment": 0.2911
+      },
+      {
+        "rank": 4,
+        "concept_idx": 249204,
+        "concept": "moderately extensive subcutaneous emphysema",
+        "alignment": 0.2887
+      },
+      {
+        "rank": 5,
+        "concept_idx": 8628,
+        "concept": "relatively large focus of subcutaneous emphysema",
+        "alignment": 0.2871
+      },
+      {
+        "rank": 6,
+        "concept_idx": 330466,
+        "concept": "extensive soft tissue subcutaneous emphysema unchanged",
+        "alignment": 0.284
+      },
+      {
+        "rank": 7,
+        "concept_idx": 365065,
+        "concept": "grossly stable extensive subcutaneous emphysema",
+        "alignment": 0.2838
+      },
+      {
+        "rank": 8,
+        "concept_idx": 298323,
+        "concept": "large amount of subcutaneous emphysema unchanged",
+        "alignment": 0.2826
+      },
+      {
+        "rank": 9,
+        "concept_idx": 31291,
+        "concept": "unchanged extensive subcutaneous emphysema",
+        "alignment": 0.2823
+      },
+      {
+        "rank": 10,
+        "concept_idx": 44502,
+        "concept": "very severe subcutaneous emphysema",
+        "alignment": 0.2815
+      },
+      {
+        "rank": 11,
+        "concept_idx": 21012,
+        "concept": "interval appearance of extensive subcutaneous emphysema",
+        "alignment": 0.2814
+      },
+      {
+        "rank": 12,
+        "concept_idx": 123096,
+        "concept": "unchanged diffuse subcutaneous emphysema",
+        "alignment": 0.2805
+      },
+      {
+        "rank": 13,
+        "concept_idx": 176592,
+        "concept": "extensive amount of subcutaneous emphysema",
+        "alignment": 0.2799
+      },
+      {
+        "rank": 14,
+        "concept_idx": 100499,
+        "concept": "moderately severe subcutaneous emphysema in the left chest wall and axilla",
+        "alignment": 0.2788
+      },
+      {
+        "rank": 15,
+        "concept_idx": 192244,
+        "concept": "extensive subcutaneous emphysema along both lateral chest walls",
+        "alignment": 0.2788
+      },
+      {
+        "rank": 16,
+        "concept_idx": 64520,
+        "concept": "diffuse calcifications and tortuosity of the aorta",
+        "alignment": 0.2782
+      },
+      {
+        "rank": 17,
+        "concept_idx": 175034,
+        "concept": "stable extensive subcutaneous emphysema in the lateral chest wall, pectoralis muscles and cervical regions bilaterally",
+        "alignment": 0.2779
+      },
+      {
+        "rank": 18,
+        "concept_idx": 57078,
+        "concept": "extensive subcutaneous emphysema unchanged or increased",
+        "alignment": 0.2777
+      },
+      {
+        "rank": 19,
+        "concept_idx": 321985,
+        "concept": "upper lobectomy changes with ipsilateral right hemithorax volume loss and mediastinal shift",
+        "alignment": 0.2771
+      },
+      {
+        "rank": 20,
+        "concept_idx": 32410,
+        "concept": "moderately severe subcutaneous emphysema in the left chest wall",
+        "alignment": 0.2771
+      },
+      {
+        "rank": 21,
+        "concept_idx": 276233,
+        "concept": "extensive amount of subcutaneous emphysema within the chest wall bilaterally extending into the neck",
+        "alignment": 0.2758
+      },
+      {
+        "rank": 22,
+        "concept_idx": 365124,
+        "concept": "extremely severe subcutaneous emphysema",
+        "alignment": 0.2758
+      },
+      {
+        "rank": 23,
+        "concept_idx": 342256,
+        "concept": "extensive subcutaneous emphysema is again seen",
+        "alignment": 0.2751
+      },
+      {
+        "rank": 24,
+        "concept_idx": 292319,
+        "concept": "extensive subcutaneous emphysema has markedly improved",
+        "alignment": 0.2749
+      },
+      {
+        "rank": 25,
+        "concept_idx": 52932,
+        "concept": "unchanged subcutaneous and mediastinal emphysema",
+        "alignment": 0.2744
+      }
+    ],
+    "top_negative": [
+      {
+        "rank": 1,
+        "concept_idx": 81280,
+        "concept": "lvad and aicd devices are unchanged",
+        "alignment": -0.2543
+      },
+      {
+        "rank": 2,
+        "concept_idx": 237094,
+        "concept": "interval development of a retrocardiac consolidation and patchy opacity at the right base",
+        "alignment": -0.249
+      },
+      {
+        "rank": 3,
+        "concept_idx": 39132,
+        "concept": "supportive devices include a right port, its tip projects over the anticipated location of the right atrium",
+        "alignment": -0.248
+      },
+      {
+        "rank": 4,
+        "concept_idx": 86230,
+        "concept": "stable retrocardiac consolidation with an associated effusion",
+        "alignment": -0.245
+      },
+      {
+        "rank": 5,
+        "concept_idx": 261656,
+        "concept": "stable positioning of the swan-ganz catheter",
+        "alignment": -0.2438
+      },
+      {
+        "rank": 6,
+        "concept_idx": 309868,
+        "concept": "retrocardiac airspace consolidation containing air bronchograms",
+        "alignment": -0.2434
+      },
+      {
+        "rank": 7,
+        "concept_idx": 144911,
+        "concept": "opacities in the left retrocardiac region are a combination of pleural effusion and adjacent left lower lobe consolidation",
+        "alignment": -0.2425
+      },
+      {
+        "rank": 8,
+        "concept_idx": 263338,
+        "concept": "pneumonia is felt less likely",
+        "alignment": -0.2386
+      },
+      {
+        "rank": 9,
+        "concept_idx": 264896,
+        "concept": "increasing retrocardiac consolidation and likely associated effusion",
+        "alignment": -0.2386
+      },
+      {
+        "rank": 10,
+        "concept_idx": 216532,
+        "concept": "right basal consolidation and left retrocardiac consolidations unchanged",
+        "alignment": -0.2368
+      },
+      {
+        "rank": 11,
+        "concept_idx": 233780,
+        "concept": "underlying pneumonia is suspected",
+        "alignment": -0.2365
+      },
+      {
+        "rank": 12,
+        "concept_idx": 167040,
+        "concept": "increasing left lower lobe opacities are a combination of increasing focal small effusion and adjacent consolidation",
+        "alignment": -0.2348
+      },
+      {
+        "rank": 13,
+        "concept_idx": 87654,
+        "concept": "pneumonia is of serious concern",
+        "alignment": -0.2348
+      },
+      {
+        "rank": 14,
+        "concept_idx": 32197,
+        "concept": "retrocardiac and right hilar consolidations are worrisome for pneumonia/aspiration",
+        "alignment": -0.2334
+      },
+      {
+        "rank": 15,
+        "concept_idx": 125984,
+        "concept": "additional retrocardiac opacity may represent parenchymal consolidation or atelectasis",
+        "alignment": -0.2332
+      },
+      {
+        "rank": 16,
+        "concept_idx": 216021,
+        "concept": "increased retrocardiac opacification may reflect a small left pleural effusion and atelectasis or consolidation",
+        "alignment": -0.2329
+      },
+      {
+        "rank": 17,
+        "concept_idx": 310144,
+        "concept": "defibrillator and lvad in similar positioning",
+        "alignment": -0.2328
+      },
+      {
+        "rank": 18,
+        "concept_idx": 144977,
+        "concept": "increased right perihilar and retrocardiac consolidations",
+        "alignment": -0.2328
+      },
+      {
+        "rank": 19,
+        "concept_idx": 151894,
+        "concept": "interval development of dense retrocardiac consolidation",
+        "alignment": -0.2324
+      },
+      {
+        "rank": 20,
+        "concept_idx": 309548,
+        "concept": "pneumonia is of greater concern",
+        "alignment": -0.232
+      },
+      {
+        "rank": 21,
+        "concept_idx": 20826,
+        "concept": "persistent retrocardiac consolidation with an associated effusion",
+        "alignment": -0.2313
+      },
+      {
+        "rank": 22,
+        "concept_idx": 181156,
+        "concept": "increasing retrocardiac consolidation in the setting of a layering effusion likely reflects compressive atelectasis",
+        "alignment": -0.231
+      },
+      {
+        "rank": 23,
+        "concept_idx": 347992,
+        "concept": "similar, fainter consolidation in the left retrocardiac region",
+        "alignment": -0.231
+      },
+      {
+        "rank": 24,
+        "concept_idx": 250576,
+        "concept": "retrocardiac opacity, likely reflecting a combination of consolidation and effusion",
+        "alignment": -0.2306
+      },
+      {
+        "rank": 25,
+        "concept_idx": 176396,
+        "concept": "et tube, transvenous right atrial and right ventricular pacer leads, right subclavian central venous catheter, feeding tube, and right supraclavicular catheter set in standard placements",
+        "alignment": -0.2305
+      }
+    ]
+  },
+  "Fracture": {
+    "top_positive": [
+      {
+        "rank": 1,
+        "concept_idx": 156508,
+        "concept": "possible subluxation or dislocation of the left glenohumeral joint",
+        "alignment": 0.2772
+      },
+      {
+        "rank": 2,
+        "concept_idx": 140222,
+        "concept": "possible subluxation/dislocation of left glenohumeral joint",
+        "alignment": 0.2757
+      },
+      {
+        "rank": 3,
+        "concept_idx": 251681,
+        "concept": "possible anterior dislocation of the left glenohumeral joint",
+        "alignment": 0.2713
+      },
+      {
+        "rank": 4,
+        "concept_idx": 35827,
+        "concept": "apparent inferior subluxation of the right glenohumeral joint",
+        "alignment": 0.2689
+      },
+      {
+        "rank": 5,
+        "concept_idx": 277368,
+        "concept": "displaced transverse left humeral diaphysis fracture",
+        "alignment": 0.2682
+      },
+      {
+        "rank": 6,
+        "concept_idx": 279469,
+        "concept": "apparent anterior dislocation of the left glenohumeral joint",
+        "alignment": 0.2668
+      },
+      {
+        "rank": 7,
+        "concept_idx": 40990,
+        "concept": "spinal stimulator device with tip projecting over the midline lower thoracic spine",
+        "alignment": 0.2665
+      },
+      {
+        "rank": 8,
+        "concept_idx": 5729,
+        "concept": "superior subluxation of the right glenohumeral joint",
+        "alignment": 0.2662
+      },
+      {
+        "rank": 9,
+        "concept_idx": 260091,
+        "concept": "anterior dislocation of the left glenohumeral joint",
+        "alignment": 0.2654
+      },
+      {
+        "rank": 10,
+        "concept_idx": 44234,
+        "concept": "bilateral glenohumeral joint osteoarthritis",
+        "alignment": 0.2654
+      },
+      {
+        "rank": 11,
+        "concept_idx": 161304,
+        "concept": "no wire fracture or rotation of generator pack is identified",
+        "alignment": 0.2649
+      },
+      {
+        "rank": 12,
+        "concept_idx": 332261,
+        "concept": "non sclerotic lesion in the shaft of the right humerus",
+        "alignment": 0.2648
+      },
+      {
+        "rank": 13,
+        "concept_idx": 111020,
+        "concept": "dislocation of the left glenohumeral joint",
+        "alignment": 0.2643
+      },
+      {
+        "rank": 14,
+        "concept_idx": 24661,
+        "concept": "spinal stimulator electrodes in unchanged position",
+        "alignment": 0.2642
+      },
+      {
+        "rank": 15,
+        "concept_idx": 105115,
+        "concept": "uppermost apices obscured by the patient's head",
+        "alignment": 0.2641
+      },
+      {
+        "rank": 16,
+        "concept_idx": 323226,
+        "concept": "probable dislocation of the left glenohumeral joint",
+        "alignment": 0.2631
+      },
+      {
+        "rank": 17,
+        "concept_idx": 191928,
+        "concept": "fracture of the two most inferior cervical spine screws is new since ___",
+        "alignment": 0.2627
+      },
+      {
+        "rank": 18,
+        "concept_idx": 98533,
+        "concept": "extensive left glenohumeral osteoarthritis with bursal calcification",
+        "alignment": 0.2625
+      },
+      {
+        "rank": 19,
+        "concept_idx": 309252,
+        "concept": "exuberant osteophyte formation involving the glenohumeral joints, more so on the left",
+        "alignment": 0.2622
+      },
+      {
+        "rank": 20,
+        "concept_idx": 141682,
+        "concept": "patient's neck and chin overly the medial lung apices",
+        "alignment": 0.2614
+      },
+      {
+        "rank": 21,
+        "concept_idx": 309660,
+        "concept": "right glenohumeral joint barely included",
+        "alignment": 0.2613
+      },
+      {
+        "rank": 22,
+        "concept_idx": 120302,
+        "concept": "loose body adjacent to the left glenohumeral joint",
+        "alignment": 0.2613
+      },
+      {
+        "rank": 23,
+        "concept_idx": 38728,
+        "concept": "bilateral glenohumeral osteoarthritis",
+        "alignment": 0.2612
+      },
+      {
+        "rank": 24,
+        "concept_idx": 285466,
+        "concept": "intramedullary rod with screws in the proximal humerus",
+        "alignment": 0.2612
+      },
+      {
+        "rank": 25,
+        "concept_idx": 228904,
+        "concept": "soft tissues of chin obscure lung apices",
+        "alignment": 0.2612
+      }
+    ],
+    "top_negative": [
+      {
+        "rank": 1,
+        "concept_idx": 339642,
+        "concept": "unchanged, dense, left lower lobe consolidation with silhouetting of the left hemidiaphragm",
+        "alignment": -0.1686
+      },
+      {
+        "rank": 2,
+        "concept_idx": 235382,
+        "concept": "patchy opacity throughout the mid and lower zones of the left lung, with additional retrocardiac density, consistent with left lower lobe collapse and/or consolidation and a small left effusion, with obscuration of the left hemidiaphragm",
+        "alignment": -0.1583
+      },
+      {
+        "rank": 3,
+        "concept_idx": 175412,
+        "concept": "left retrocardiac opacity with areas of consolidation and likely left-sided pleural fluid",
+        "alignment": -0.1459
+      },
+      {
+        "rank": 4,
+        "concept_idx": 86230,
+        "concept": "stable retrocardiac consolidation with an associated effusion",
+        "alignment": -0.1438
+      },
+      {
+        "rank": 5,
+        "concept_idx": 211981,
+        "concept": "et tube, feeding tube, right internal jugular line are in unchanged locations",
+        "alignment": -0.1423
+      },
+      {
+        "rank": 6,
+        "concept_idx": 245892,
+        "concept": "persistent left pleural effusion with retrocardiac opacity",
+        "alignment": -0.1413
+      },
+      {
+        "rank": 7,
+        "concept_idx": 342568,
+        "concept": "dense left retrocardiac opacity, atelectasis versus consolidation",
+        "alignment": -0.1403
+      },
+      {
+        "rank": 8,
+        "concept_idx": 34841,
+        "concept": "chest tube in the left lower hemithorax with persistent retrocardiac opacification and pleural effusion",
+        "alignment": -0.1387
+      },
+      {
+        "rank": 9,
+        "concept_idx": 67845,
+        "concept": "cardiomediastinal silhouette partially obscured by retrocardiac opacity and left pleural effusion",
+        "alignment": -0.1371
+      },
+      {
+        "rank": 10,
+        "concept_idx": 98027,
+        "concept": "no relevant change since the prior exam with similar position of endotracheal tube, low lung volumes, left hemidiaphragm elevation, left base consolidation, and large gas within the stomach",
+        "alignment": -0.1364
+      },
+      {
+        "rank": 11,
+        "concept_idx": 308471,
+        "concept": "lungs remain clear of consolidation, effusion, or pneumothorax",
+        "alignment": -0.1352
+      },
+      {
+        "rank": 12,
+        "concept_idx": 270683,
+        "concept": "redemonstration of a large left lung base opacity associated with pleural effusion",
+        "alignment": -0.1347
+      },
+      {
+        "rank": 13,
+        "concept_idx": 85022,
+        "concept": "stable retrocardiac opacity with small left pleural effusion",
+        "alignment": -0.1334
+      },
+      {
+        "rank": 14,
+        "concept_idx": 303708,
+        "concept": "left retrocardiac consolidation in left pleural effusion",
+        "alignment": -0.1334
+      },
+      {
+        "rank": 15,
+        "concept_idx": 283586,
+        "concept": "left retrocardiac consolidation associated with left pleural effusion",
+        "alignment": -0.1332
+      },
+      {
+        "rank": 16,
+        "concept_idx": 107643,
+        "concept": "dense retrocardiac opacity consistent with moderate size left pleural effusion",
+        "alignment": -0.1329
+      },
+      {
+        "rank": 17,
+        "concept_idx": 209530,
+        "concept": "heart size is intervally enlarged, but remains normal",
+        "alignment": -0.1303
+      },
+      {
+        "rank": 18,
+        "concept_idx": 162396,
+        "concept": "lungs remain clear of confluent consolidation, effusion or pneumothorax",
+        "alignment": -0.1297
+      },
+      {
+        "rank": 19,
+        "concept_idx": 155126,
+        "concept": "dense retrocardiac atelectasis or consolidation unchanged, consistent with persistent left lower lobe collapse",
+        "alignment": -0.1291
+      },
+      {
+        "rank": 20,
+        "concept_idx": 356106,
+        "concept": "single frontal chest radiograph demonstrates stable moderate loculated left pleural effusion",
+        "alignment": -0.1282
+      },
+      {
+        "rank": 21,
+        "concept_idx": 256428,
+        "concept": "left retrocardiac consolidation is extensive and unchanged",
+        "alignment": -0.1278
+      },
+      {
+        "rank": 22,
+        "concept_idx": 79755,
+        "concept": "et tube, right internal jugular line, and feeding tube are in standard placements",
+        "alignment": -0.1276
+      },
+      {
+        "rank": 23,
+        "concept_idx": 197665,
+        "concept": "left lung, left effusion, and left lower lobe collapse and/or consolidation are grossly unchanged",
+        "alignment": -0.1271
+      },
+      {
+        "rank": 24,
+        "concept_idx": 251226,
+        "concept": "consolidation, bronchial wall thickening, and large left pleural effusion",
+        "alignment": -0.1266
+      },
+      {
+        "rank": 25,
+        "concept_idx": 246700,
+        "concept": "moderate left pleural effusion with dense retrocardiac consolidation",
+        "alignment": -0.1264
+      }
+    ]
+  },
+  "Support Devices": {
+    "top_positive": [
+      {
+        "rank": 1,
+        "concept_idx": 126432,
+        "concept": "median sternotomy hardware is again noted",
+        "alignment": 0.4039
+      },
+      {
+        "rank": 2,
+        "concept_idx": 211109,
+        "concept": "redemonstration of midline sternotomy wires and fixation devices",
+        "alignment": 0.3988
+      },
+      {
+        "rank": 3,
+        "concept_idx": 9001,
+        "concept": "median sternotomy wires and lumbar fusion hardware noted",
+        "alignment": 0.3987
+      },
+      {
+        "rank": 4,
+        "concept_idx": 170230,
+        "concept": "median sternotomy wires and additional hardware identified",
+        "alignment": 0.3976
+      },
+      {
+        "rank": 5,
+        "concept_idx": 360017,
+        "concept": "sternotomy hardware is noted",
+        "alignment": 0.3896
+      },
+      {
+        "rank": 6,
+        "concept_idx": 59614,
+        "concept": "median sternotomy hardware/sternal fixation devices",
+        "alignment": 0.3882
+      },
+      {
+        "rank": 7,
+        "concept_idx": 1605,
+        "concept": "left bronchial stents, wires and upper mediastinal drain remain in place",
+        "alignment": 0.3882
+      },
+      {
+        "rank": 8,
+        "concept_idx": 266355,
+        "concept": "median sternotomy hardware is noted",
+        "alignment": 0.3851
+      },
+      {
+        "rank": 9,
+        "concept_idx": 275350,
+        "concept": "median sternotomy wires and spinal fusion hardware noted",
+        "alignment": 0.3832
+      },
+      {
+        "rank": 10,
+        "concept_idx": 141462,
+        "concept": "median sternotomy wires and a tracheostomy are stable in position",
+        "alignment": 0.3826
+      },
+      {
+        "rank": 11,
+        "concept_idx": 335785,
+        "concept": "valve replacement hardware and sternotomy wires",
+        "alignment": 0.3787
+      },
+      {
+        "rank": 12,
+        "concept_idx": 358466,
+        "concept": "tracheostomy and mediastinal wires seen",
+        "alignment": 0.3772
+      },
+      {
+        "rank": 13,
+        "concept_idx": 146636,
+        "concept": "median sternotomy wires and closure devices are intact",
+        "alignment": 0.3771
+      },
+      {
+        "rank": 14,
+        "concept_idx": 16477,
+        "concept": "new cardiac operation and sternotomy wire placement",
+        "alignment": 0.3764
+      },
+      {
+        "rank": 15,
+        "concept_idx": 40518,
+        "concept": "sternotomy wires and valve hardware are intact",
+        "alignment": 0.3762
+      },
+      {
+        "rank": 16,
+        "concept_idx": 11082,
+        "concept": "sternotomy drains or fixation devices unchanged",
+        "alignment": 0.3761
+      },
+      {
+        "rank": 17,
+        "concept_idx": 228046,
+        "concept": "sternotomy wires and cardiac valve devices intact and unchanged",
+        "alignment": 0.3749
+      },
+      {
+        "rank": 18,
+        "concept_idx": 257465,
+        "concept": "pacing hardware, surgical clips, and sternal wires are again seen",
+        "alignment": 0.3735
+      },
+      {
+        "rank": 19,
+        "concept_idx": 11158,
+        "concept": "projection of the sternal wires and fixation devices is stable",
+        "alignment": 0.3734
+      },
+      {
+        "rank": 20,
+        "concept_idx": 162263,
+        "concept": "lungs are clear where not obscured by overlying cardiac leads and wires",
+        "alignment": 0.3727
+      },
+      {
+        "rank": 21,
+        "concept_idx": 144015,
+        "concept": "sternotomy hardware is stable",
+        "alignment": 0.3714
+      },
+      {
+        "rank": 22,
+        "concept_idx": 171925,
+        "concept": "no break or change in alignment of median sternotomy wires",
+        "alignment": 0.3704
+      },
+      {
+        "rank": 23,
+        "concept_idx": 341284,
+        "concept": "sternotomy wires and mitral valve hardware is seen",
+        "alignment": 0.3702
+      },
+      {
+        "rank": 24,
+        "concept_idx": 10400,
+        "concept": "tracheostomy, median sternotomy wires, and valve replacement noted",
+        "alignment": 0.3702
+      },
+      {
+        "rank": 25,
+        "concept_idx": 63588,
+        "concept": "aortic valve replacement hardware is seen",
+        "alignment": 0.3699
+      }
+    ],
+    "top_negative": [
+      {
+        "rank": 1,
+        "concept_idx": 195882,
+        "concept": "underlying infection cannot be completely excluded",
+        "alignment": -0.2534
+      },
+      {
+        "rank": 2,
+        "concept_idx": 332612,
+        "concept": "large air-fluid levels in the upper right lung anteriorly and posteriorly unchanged",
+        "alignment": -0.2491
+      },
+      {
+        "rank": 3,
+        "concept_idx": 212537,
+        "concept": "large anterior component of moderate-to-large right pleural effusion",
+        "alignment": -0.2458
+      },
+      {
+        "rank": 4,
+        "concept_idx": 191452,
+        "concept": "massive thoracic lymphadenopathy",
+        "alignment": -0.2444
+      },
+      {
+        "rank": 5,
+        "concept_idx": 152968,
+        "concept": "large right pleural effusion with adjacent compressive atelectasis",
+        "alignment": -0.2344
+      },
+      {
+        "rank": 6,
+        "concept_idx": 11843,
+        "concept": "known massive displaced right rib fractures",
+        "alignment": -0.2311
+      },
+      {
+        "rank": 7,
+        "concept_idx": 35598,
+        "concept": "moderate-to-severe rightward convex curvature along the mid thoracic spine",
+        "alignment": -0.2308
+      },
+      {
+        "rank": 8,
+        "concept_idx": 347571,
+        "concept": "extensive pleural tumor in mediastinal adenopathy",
+        "alignment": -0.2292
+      },
+      {
+        "rank": 9,
+        "concept_idx": 193296,
+        "concept": "large right apical mass is constant in size and morphology",
+        "alignment": -0.227
+      },
+      {
+        "rank": 10,
+        "concept_idx": 298476,
+        "concept": "right-sided moderate to large hydrothorax increased in size",
+        "alignment": -0.2268
+      },
+      {
+        "rank": 11,
+        "concept_idx": 225875,
+        "concept": "findings compatible with stage ii sarcoid",
+        "alignment": -0.2267
+      },
+      {
+        "rank": 12,
+        "concept_idx": 118565,
+        "concept": "very large soft tissue masses surrounding the thorax indicative of morbid obesity",
+        "alignment": -0.2256
+      },
+      {
+        "rank": 13,
+        "concept_idx": 40920,
+        "concept": "large right pleural effusion with associated compressive atelectasis",
+        "alignment": -0.2248
+      },
+      {
+        "rank": 14,
+        "concept_idx": 183252,
+        "concept": "large mass contiguous with the upper pole of the right hilus and adjacent mediastinum",
+        "alignment": -0.2246
+      },
+      {
+        "rank": 15,
+        "concept_idx": 304790,
+        "concept": "marked increase in size of a moderate to large right pleural effusion",
+        "alignment": -0.2246
+      },
+      {
+        "rank": 16,
+        "concept_idx": 348464,
+        "concept": "moderate hydrothorax on the right",
+        "alignment": -0.2239
+      },
+      {
+        "rank": 17,
+        "concept_idx": 309404,
+        "concept": "extremely large amount of subcutaneous gas",
+        "alignment": -0.2214
+      },
+      {
+        "rank": 18,
+        "concept_idx": 174534,
+        "concept": "relatively large right apical air-fluid level",
+        "alignment": -0.2211
+      },
+      {
+        "rank": 19,
+        "concept_idx": 69566,
+        "concept": "right-sided moderate-to-large pleural effusion",
+        "alignment": -0.2211
+      },
+      {
+        "rank": 20,
+        "concept_idx": 136087,
+        "concept": "right hemi thorax completely opacified",
+        "alignment": -0.2197
+      },
+      {
+        "rank": 21,
+        "concept_idx": 203310,
+        "concept": "large right pleural effusion collapsing the lower half of the right lung",
+        "alignment": -0.2197
+      },
+      {
+        "rank": 22,
+        "concept_idx": 179965,
+        "concept": "severe end stage changes from sarcoidosis",
+        "alignment": -0.2196
+      },
+      {
+        "rank": 23,
+        "concept_idx": 279279,
+        "concept": "large mass involving the mid and lower pole regions of the left hilus",
+        "alignment": -0.2194
+      },
+      {
+        "rank": 24,
+        "concept_idx": 289901,
+        "concept": "large right pleural effusion with compressive atelectasis at the base",
+        "alignment": -0.2193
+      },
+      {
+        "rank": 25,
+        "concept_idx": 128373,
+        "concept": "massive interval increase in right lateral chest wall and anterior chest wall subcutaneous air",
+        "alignment": -0.2193
+      }
+    ]
+  }
+}

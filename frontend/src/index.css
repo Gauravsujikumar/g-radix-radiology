@@ -1,0 +1,291 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --color-navy-950: #090d16;
+  --color-navy-900: #0f172a;
+  --color-navy-800: #1e293b;
+  --color-teal-clinical: #0d9488;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    font-family: var(--font-sans);
+  }
+}
+
+/* Custom subtle scrollbars for PACS & dense radiology tables */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ===== Full-Screen G-RADIX Motion System (60 FPS vector animations) ===== */
+@keyframes gradix-wave-in-tr {
+  0% {
+    transform: translate(35%, -35%) scale(0.92);
+    opacity: 0;
+  }
+  100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes gradix-wave-in-bl {
+  0% {
+    transform: translate(-35%, 35%) scale(0.92);
+    opacity: 0;
+  }
+  100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes gradix-logo-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.84) translateY(14px);
+    filter: blur(6px);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.03) translateY(-2px);
+    filter: blur(0px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+    filter: blur(0px);
+  }
+}
+
+@keyframes gradix-shimmer {
+  0% {
+    transform: translateX(-140%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(260%) skewX(-20deg);
+  }
+}
+
+@keyframes gradix-ecg-draw {
+  0% {
+    stroke-dashoffset: 620;
+    opacity: 0.25;
+  }
+  55% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: -120;
+    opacity: 0.7;
+  }
+}
+
+@keyframes gradix-scan-sweep {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.85;
+  }
+  85% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+}
+
+@keyframes gradix-ring-expand {
+  0% {
+    transform: scale(0.55);
+    opacity: 0.65;
+  }
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+@keyframes gradix-spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes gradix-progress {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+.anim-wave-tr {
+  animation: gradix-wave-in-tr 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.anim-wave-bl {
+  animation: gradix-wave-in-bl 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.anim-logo-pop {
+  animation: gradix-logo-pop 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.anim-shimmer {
+  animation: gradix-shimmer 1.7s ease-in-out 0.45s infinite;
+}
+.anim-ecg {
+  stroke-dasharray: 620;
+  stroke-dashoffset: 620;
+  animation: gradix-ecg-draw 2.15s ease-in-out infinite;
+}
+.anim-scan-sweep {
+  animation: gradix-scan-sweep 2.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+.anim-ring-1 {
+  animation: gradix-ring-expand 2.5s ease-out infinite;
+}
+.anim-ring-2 {
+  animation: gradix-ring-expand 2.5s ease-out 0.85s infinite;
+}
+@keyframes gradix-spin-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes gradix-float-a {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(22px, -18px) scale(1.08);
+  }
+}
+
+@keyframes gradix-float-b {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(-24px, 20px) scale(1.1);
+  }
+}
+
+@keyframes gradix-text-up {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+    letter-spacing: 0.34em;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    letter-spacing: 0.24em;
+  }
+}
+
+@keyframes gradix-badge-in {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes gradix-bar-glow {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+.anim-spin-slow {
+  animation: gradix-spin-slow 18s linear infinite;
+}
+.anim-spin-reverse {
+  animation: gradix-spin-reverse 24s linear infinite;
+}
+.anim-float-a {
+  animation: gradix-float-a 6.5s ease-in-out infinite;
+}
+.anim-float-b {
+  animation: gradix-float-b 7.5s ease-in-out infinite;
+}
+.anim-text-up {
+  animation: gradix-text-up 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.4s both;
+}
+
+/* Speed up splash entrance & motion cleanly on fast post-login refreshes/transitions */
+.splash-fast .anim-wave-tr,
+.splash-fast .anim-wave-bl {
+  animation-duration: 0.45s;
+}
+.splash-fast .anim-logo-pop {
+  animation-duration: 0.45s;
+}
+.splash-fast .anim-text-up {
+  animation-duration: 0.4s;
+  animation-delay: 0.1s;
+}
+.splash-fast .anim-ecg {
+  animation-duration: 0.9s;
+}
+.splash-fast .anim-scan-sweep {
+  animation-duration: 1s;
+}
+.splash-fast .anim-shimmer {
+  animation-duration: 0.75s;
+  animation-delay: 0.15s;
+}
+
+/* Smooth cross-fade transition when switching heatmap / concept / disease on X-ray */
+@keyframes gradix-xray-swap {
+  0% {
+    opacity: 0;
+    transform: scale(1.015);
+  }
+  100% {
+    opacity: var(--hm-opacity, 0.7);
+    transform: scale(1);
+  }
+}
+
+.anim-xray-swap {
+  animation: gradix-xray-swap 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>G-RADIX — Radiology AI Workstation</title>
+    <link rel="icon" type="image/png" href="/branding/gradix-favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#f4f7fb] text-slate-900 antialiased">
+    <div id="root">
+      <!-- Pre-mount fallback so a blank screen never flashes on reload or stalled JS -->
+      <div
+        style="
+          position: fixed;
+          inset: 0;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          background: radial-gradient(ellipse at center, #ffffff 0%, #f2faf4 52%, #e1f3e7 100%);
+        "
+      >
+        <img
+          src="/branding/gradix-logo-transparent.png"
+          alt="G-RADIX Radiology AI"
+          style="width: min(460px, 78vw); filter: drop-shadow(0 14px 34px rgba(6, 95, 48, 0.16))"
+        />
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

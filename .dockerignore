@@ -1,0 +1,45 @@
+# Exclude Node/Vite dev artifacts
+frontend/node_modules
+frontend/dist
+
+# Exclude Python caches & local virtual environments
+__pycache__
+**/__pycache__
+*.pyc
+.venv
+venv
+env
+.pytest_cache
+.ipynb_checkpoints
+
+# Exclude unused massive pretrained weights (~9.7 GB NOT needed for live inference!)
+models/pretrained/clear/concepts_embeddings_sfr_mistral.pickle
+models/pretrained/clear/sfr_mistral_368294_fp16.npy
+models/pretrained/clear/concept_embeddings_368294.pt
+models/pretrained/CLEAR/.cache
+*.incomplete
+*.lock
+
+# Exclude raw dataset, notebooks & docs (keep tiny JSON summaries required by Model Metrics!)
+dataset/raw
+dataset/processed/images_448
+dataset/processed/features
+dataset/splits/*
+!dataset/splits/split_metadata.json
+notebooks
+documentation
+evaluation/graphs
+
+# Exclude local runtime data (mounted as persistent volume in Docker)
+backend/database/clear_hospital.db
+backend/uploads/xrays
+backend/uploads/heatmaps
+backend/uploads/reports
+backend/uploads/pdfs
+
+# Exclude OS / editor clutter
+.git
+.gitignore
+.DS_Store
+Thumbs.db
+*.log
